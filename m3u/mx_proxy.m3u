@@ -1,216 +1,222 @@
 #EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz"
-#EXTINF:-1 tvg-id="MonteMaria.mx@SD" tvg-logo="https://i.imgur.com/0rMHbbM.png" group-title="Religious",[492ms] Monte Maria (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca9af4645e15.streamlock.net%2Fmontemaria%2Fvideomontemaria%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="XHGVTDT.mx@SD" tvg-logo="https://i.imgur.com/15kcNRb.png" group-title="Undefined",[498ms] XHGV-TDT (360p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca9af4645e15.streamlock.net%2Frtv%2Fvideortv%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="MexiquenseTV.mx@SD" tvg-logo="https://i.imgur.com/iVfzakA.png" group-title="General",[499ms] Mexiquense TV (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5e50264bd6766.streamlock.net%2Fmexiquense%2Fvideomexiquense%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="UltraTVPuebla.mx@SD" tvg-logo="https://www.ultralaradio.mx/sad/imagenes/sucursales/1.png" group-title="Undefined",[499ms] Ultra TV Puebla (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5e50264bd6766.streamlock.net%2Ftelemetrika2%2Fsmil%3Atelemetrika2.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="XHIJTDT.mx@SD" tvg-logo="https://i.imgur.com/oRudPXX.png" group-title="General",[500ms] XHIJ-TDT (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="TVMarLosCabos.mx@SD" tvg-logo="https://i.imgur.com/z9iVlMn.png" group-title="General",[494ms] TV Mar Los Cabos (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5fc584f3f19c9.streamlock.net%2Ftvmarloscabos%2Fsmil%3Atvmarloscabos.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="XHIJTDT.mx@SD" tvg-logo="https://i.imgur.com/oRudPXX.png" group-title="General",[496ms] XHIJ-TDT (720p) [Not 24/7]
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5e50264bd6766.streamlock.net%2Fcanal44%2Fvideocanal44%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TVMarPuertoVallarta.mx@SD" tvg-logo="https://i.imgur.com/z9iVlMn.png" group-title="General",[501ms] TV Mar Puerto Vallarta (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca9af4645e15.streamlock.net%2Ftvmarvallarta%2Fvideotvmarvallarta%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="IcrtvColima.mx@SD" tvg-logo="https://i.imgur.com/iUks0ot.png" group-title="Legislative",[503ms] Icrtv Colima (1080p)
+#EXTINF:-1 tvg-id="MexiquenseTV.mx@SD" tvg-logo="https://i.imgur.com/iVfzakA.png" group-title="General",[497ms] Mexiquense TV (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5e50264bd6766.streamlock.net%2Fmexiquense%2Fvideomexiquense%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="PSNCanal452.mx@SD" tvg-logo="https://i.imgur.com/7i7GkSL.png" group-title="News",[498ms] PSN Canal 45.2 (288p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fsrspsn2.live%2Flive%2Flivestream.m3u8
+#EXTINF:-1 tvg-id="XHTTGTDT.mx@SD" tvg-logo="https://i.imgur.com/dw6puHC.png" group-title="General",[498ms] XHTTG-TDT (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca9af4645e15.streamlock.net%2Fchiapas%2Fvideochiapas%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="Canal44.mx@SD" tvg-logo="https://i.imgur.com/YDp8MlN.png" group-title="Undefined",[498ms] Canal 44 (720p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5e50264bd6766.streamlock.net%2Fcanal442%2Fvideocanal442%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="TVCuatro42.mx@SD" tvg-logo="https://i.imgur.com/Of044Jx.png" group-title="Culture",[499ms] TV Cuatro 4.2 (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5f2c1b0d880e5.streamlock.net%2Ftv42%2Ftv42.smil%2F.m3u8
+#EXTINF:-1 tvg-id="IcrtvColima.mx@SD" tvg-logo="https://i.imgur.com/iUks0ot.png" group-title="Legislative",[500ms] Icrtv Colima (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5fc584f3f19c9.streamlock.net%2Ficrtvcolima%2Fsmil%3Aicrtvcolima.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="NueveTV.mx@SD" tvg-logo="https://i.imgur.com/3fzB7zY.png" group-title="General",[501ms] Nueve TV (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca9af4645e15.streamlock.net%2Fnuevetv%2Fvideonuevetv%2F.m3u8
+#EXTINF:-1 tvg-id="XHGVTDT.mx@SD" tvg-logo="https://i.imgur.com/15kcNRb.png" group-title="Undefined",[503ms] XHGV-TDT (360p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca9af4645e15.streamlock.net%2Frtv%2Fvideortv%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="Canal5.mx@XETTDT" tvg-logo="https://i.imgur.com/cBC2Jre.png" group-title="General",[503ms] Canal 5 (Mexico) XET-TDT (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F45.5.118.152%3A8000%2Fplay%2Fa03i%2Findex.m3u8
 #EXTINF:-1 tvg-id="ExpresaTV.mx@SD" tvg-logo="https://i.imgur.com/kFVVGrg.png" group-title="General",[504ms] Expresa TV (720p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca9af4645e15.streamlock.net%2Fteleradio%2Fsmil%3Ateleradio.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="XHZHZTDT.mx@SD" tvg-logo="https://i.imgur.com/RxhABeK.png" group-title="General",[504ms] XHZHZ-TDT (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5f2c1b0d880e5.streamlock.net%2Fzacatecas%2Fvideozacatecas%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="AMXNoticias.mx@SD" tvg-logo="https://i.imgur.com/snIU1UA.jpg" group-title="News",[504ms] AMX Noticias (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5e50264bd6766.streamlock.net%2Fmexiquense2%2Fvideomexiquense2%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Canal10Durango.mx@SD" tvg-logo="https://i.imgur.com/H34quHQ.png" group-title="Undefined",[505ms] Canal 10 Durango (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5e50264bd6766.streamlock.net%2Fcanal10durango%2Fvideocanal10durango%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="XHTTGTDT.mx@SD" tvg-logo="https://i.imgur.com/dw6puHC.png" group-title="General",[505ms] XHTTG-TDT (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca9af4645e15.streamlock.net%2Fchiapas%2Fvideochiapas%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@North" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Animation;Kids",[506ms] Disney Jr. Latin America (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F190.14.10.19%3A16000%2Fplay%2Fa02d%2Findex.m3u8
-#EXTINF:-1 tvg-id="MultiPremier.mx@SD" tvg-logo="https://i.imgur.com/H3PzGZW.png" group-title="Movies",[506ms] MultiPremier (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F168.196.127.137%3A6001%2Fplay%2Fa08n%2Findex.m3u8
-#EXTINF:-1 tvg-id="FOX.mx@HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports",[507ms] FOX (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F186.33.57.100%3A8000%2Fplay%2Fa1t9%2Findex.m3u8
-#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Comedy",[507ms] Comedy Central Latin America (1080p)
+#EXTINF:-1 tvg-id="GoldenPlus.mx@SD" tvg-logo="https://i.imgur.com/OOEkyM2.png" group-title="Undefined",[505ms] Golden Plus (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F45.5.118.152%3A8000%2Fplay%2Fa03p%2Findex.m3u8
+#EXTINF:-1 tvg-id="UltraTVPuebla.mx@SD" tvg-logo="https://www.ultralaradio.mx/sad/imagenes/sucursales/1.png" group-title="Undefined",[506ms] Ultra TV Puebla (720p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5e50264bd6766.streamlock.net%2Ftelemetrika2%2Fsmil%3Atelemetrika2.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="TVMarPuertoVallarta.mx@SD" tvg-logo="https://i.imgur.com/z9iVlMn.png" group-title="General",[506ms] TV Mar Puerto Vallarta (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca9af4645e15.streamlock.net%2Ftvmarvallarta%2Fvideotvmarvallarta%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Comedy",[508ms] Comedy Central Latin America (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F190.93.224.42%2FCOMEDY-CENTRAL%2Findex.m3u8
-#EXTINF:-1 tvg-id="Canal22Nacional.mx@SD" tvg-logo="https://i.imgur.com/6qiYvhe.png" group-title="Undefined",[508ms] Canal 22 Nacional (720p) [Geo-blocked]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5fc584f3f19c9.streamlock.net%2Fcanal22%2Fsmil%3Acanal22.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="MC.mx@SD" tvg-logo="https://i.imgur.com/TAjbaml.png" group-title="General",[509ms] MC (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F168.196.127.137%3A6001%2Fplay%2Fa070%2Findex.m3u8
-#EXTINF:-1 tvg-id="TVMarLosCabos.mx@SD" tvg-logo="https://i.imgur.com/z9iVlMn.png" group-title="General",[512ms] TV Mar Los Cabos (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5fc584f3f19c9.streamlock.net%2Ftvmarloscabos%2Fsmil%3Atvmarloscabos.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="CineLatino.mx@SD" tvg-logo="https://i.imgur.com/2V0R0xT.png" group-title="Movies",[514ms] CineLatino (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F168.196.127.137%3A6001%2Fplay%2Fa08o%2Findex.m3u8
-#EXTINF:-1 tvg-id="TVCuatro42.mx@SD" tvg-logo="https://i.imgur.com/Of044Jx.png" group-title="Culture",[514ms] TV Cuatro 4.2 (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5f2c1b0d880e5.streamlock.net%2Ftv42%2Ftv42.smil%2F.m3u8
-#EXTINF:-1 tvg-id="PSNCanal452.mx@SD" tvg-logo="https://i.imgur.com/7i7GkSL.png" group-title="News",[523ms] PSN Canal 45.2 (288p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fsrspsn2.live%2Flive%2Flivestream.m3u8
-#EXTINF:-1 tvg-id="PresumiendoMexico.mx@SD" tvg-logo="https://i.imgur.com/bFG4Rqz.png" group-title="Culture",[530ms] Presumiendo Mexico (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F60417ddeaf0d9.streamlock.net%2Ftelemetrika%2Fsmil%3Atelemetrika.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="CBTVMichoacan.mx@SD" tvg-logo="https://i.imgur.com/oFeCIeD.png" group-title="General",[530ms] CB TV Michoacan (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca3e84a76d30.streamlock.net%2Fcbtv%2Fvideoc3b3t3v3%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Canal44.mx@SD" tvg-logo="https://i.imgur.com/YDp8MlN.png" group-title="Undefined",[532ms] Canal 44 (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5e50264bd6766.streamlock.net%2Fcanal442%2Fvideocanal442%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="CanalParlamentodelCongresodeJalisco.mx@SD" tvg-logo="https://i.imgur.com/fLpkHfZ.png" group-title="Legislative",[532ms] Canal Parlamento del Congreso de Jalisco (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F60417ddeaf0d9.streamlock.net%2Fsrtc%2Fsmil%3Asrtc.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TRCTV.mx@SD" tvg-logo="https://i.imgur.com/W4xwCdl.png" group-title="Undefined",[539ms] TRC TV (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5fe2654d6127d.streamlock.net%2Ftrc%2Fvideotrc%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Animation;Kids",[542ms] Disney Channel Latin America Mexico (720p)
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Animation;Kids",[514ms] Disney Channel Latin America Mexico (720p)
 https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F45.166.93.156%3A9999%2Fplay%2Fa0f3%2Findex.m3u8
-#EXTINF:-1 tvg-id="Azteca7.mx@SD" tvg-logo="https://i.imgur.com/UtFXjIn.png" group-title="General",[545ms] Azteca 7 (1080p)
+#EXTINF:-1 tvg-id="TVLobo.mx@SD" tvg-logo="https://i.imgur.com/q9p1Spj.png" group-title="Undefined",[516ms] TV Lobo (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca9af4645e15.streamlock.net%2Flobodurango%2Fvideolobodurango%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="MC.mx@SD" tvg-logo="https://i.imgur.com/TAjbaml.png" group-title="General",[520ms] MC (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F168.196.127.137%3A6001%2Fplay%2Fa070%2Findex.m3u8
+#EXTINF:-1 tvg-id="MultiPremier.mx@SD" tvg-logo="https://i.imgur.com/H3PzGZW.png" group-title="Movies",[520ms] MultiPremier (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F168.196.127.137%3A6001%2Fplay%2Fa08n%2Findex.m3u8
+#EXTINF:-1 tvg-id="Azteca7.mx@SD" tvg-logo="https://i.imgur.com/UtFXjIn.png" group-title="General",[524ms] Azteca 7 (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F187.245.231.226%3A8000%2Fplay%2Fa0uz%2Findex.m3u8
-#EXTINF:-1 tvg-id="TeleYucatan.mx@SD" tvg-logo="https://i.imgur.com/XkpDSmO.png" http-referrer="https://www.teleyucatan.gob.mx/" group-title="Undefined",[547ms] Tele Yucatan (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="TVMarLaPaz.mx@SD" tvg-logo="https://i.imgur.com/z9iVlMn.png" group-title="General",[525ms] TV Mar La Paz (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5fc584f3f19c9.streamlock.net%2Ftvmarlapaz%2Fsmil%3Atvmarlapaz.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="Panico.mx@SD" tvg-logo="https://i.imgur.com/XOJzlfS.png" group-title="Undefined",[525ms] Panico (576p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F181.78.8.199%3A8000%2Fplay%2Fa0bt%2Findex.m3u8
+#EXTINF:-1 tvg-id="TRCTV.mx@SD" tvg-logo="https://i.imgur.com/W4xwCdl.png" group-title="Undefined",[526ms] TRC TV (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5fe2654d6127d.streamlock.net%2Ftrc%2Fvideotrc%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="CineLatino.mx@SD" tvg-logo="https://i.imgur.com/2V0R0xT.png" group-title="Movies",[528ms] CineLatino (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F168.196.127.137%3A6001%2Fplay%2Fa08o%2Findex.m3u8
+#EXTINF:-1 tvg-id="TVPLosMochis.mx@SD" tvg-logo="https://i.imgur.com/uX1S3kt.png" group-title="General",[538ms] TVP Los Mochis (720p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca3e84a76d30.streamlock.net%2Fgpacifico2%2Fmochis.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="CBTVMichoacan.mx@SD" tvg-logo="https://i.imgur.com/oFeCIeD.png" group-title="General",[540ms] CB TV Michoacan (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca3e84a76d30.streamlock.net%2Fcbtv%2Fvideoc3b3t3v3%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="TVPMazatlan.mx@SD" tvg-logo="https://i.imgur.com/uX1S3kt.png" group-title="General",[540ms] TVP Mazatlan (720p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca3e84a76d30.streamlock.net%2Fgpacifico4%2Fsmil%3Amazatlan.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="MonteMaria.mx@SD" tvg-logo="https://i.imgur.com/0rMHbbM.png" group-title="Religious",[542ms] Monte Maria (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca9af4645e15.streamlock.net%2Fmontemaria%2Fvideomontemaria%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="FOX.mx@HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports",[543ms] FOX (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F186.33.57.100%3A8000%2Fplay%2Fa1t9%2Findex.m3u8
+#EXTINF:-1 tvg-id="PresumiendoMexico.mx@SD" tvg-logo="https://i.imgur.com/bFG4Rqz.png" group-title="Culture",[544ms] Presumiendo Mexico (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F60417ddeaf0d9.streamlock.net%2Ftelemetrika%2Fsmil%3Atelemetrika.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="TVUG.mx@SD" tvg-logo="https://i.imgur.com/pxkDpTU.jpeg" group-title="Education",[547ms] TV UG (1080p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca3e84a76d30.streamlock.net%2Funiversidadgto%2Fvideouniversidadgto%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="UAATV.mx@SD" tvg-logo="https://i.imgur.com/brCSiGh.png" group-title="Culture;Education;Public",[548ms] UAA TV (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5fe2654d6127d.streamlock.net%2Fuaa2%2Fvideouaa2%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="TVPObregon.mx@SD" tvg-logo="https://i.imgur.com/uX1S3kt.png" group-title="General",[549ms] TVP Obregon (720p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca3e84a76d30.streamlock.net%2Fgpacifico3%2Fobregon.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ImagenTV.mx@SD" tvg-logo="https://i.imgur.com/lKrRvtS.png" group-title="General",[556ms] Imagen TV (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Figd-it-runtime.otteravision.com%2Figd%2Fit%2Fit.m3u8
+#EXTINF:-1 tvg-id="Canal22Nacional.mx@SD" tvg-logo="https://i.imgur.com/6qiYvhe.png" group-title="Undefined",[559ms] Canal 22 Nacional (720p) [Geo-blocked]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5fc584f3f19c9.streamlock.net%2Fcanal22%2Fsmil%3Acanal22.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="PSN.mx@SD" tvg-logo="https://i.imgur.com/7i7GkSL.png" group-title="Entertainment;News",[567ms] PSN (288p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fsrspsn.live%2Flive%2Flivestream.m3u8
+#EXTINF:-1 tvg-id="AMXNoticias.mx@SD" tvg-logo="https://i.imgur.com/snIU1UA.jpg" group-title="News",[567ms] AMX Noticias (720p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5e50264bd6766.streamlock.net%2Fmexiquense2%2Fvideomexiquense2%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="TeleYucatan.mx@SD" tvg-logo="https://i.imgur.com/XkpDSmO.png" http-referrer="https://www.teleyucatan.gob.mx/" group-title="Undefined",[574ms] Tele Yucatan (1080p) [Geo-blocked]
 #EXTVLCOPT:http-referrer=https://www.teleyucatan.gob.mx/
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca3e84a76d30.streamlock.net%2Fteleyucatan%2Fvideoteleyucatan%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TVPObregon.mx@SD" tvg-logo="https://i.imgur.com/uX1S3kt.png" group-title="General",[547ms] TVP Obregon (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca3e84a76d30.streamlock.net%2Fgpacifico3%2Fobregon.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="UMTV.mx@SD" tvg-logo="https://i.imgur.com/sjxVdPh.png" group-title="Undefined",[547ms] UMTV (1080p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F60417ddeaf0d9.streamlock.net%2Fmontemorelos%2Fvideomontemorelos%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="UAATV.mx@SD" tvg-logo="https://i.imgur.com/brCSiGh.png" group-title="Culture;Education;Public",[549ms] UAA TV (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5fe2654d6127d.streamlock.net%2Fuaa2%2Fvideouaa2%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TVMarLaPaz.mx@SD" tvg-logo="https://i.imgur.com/z9iVlMn.png" group-title="General",[551ms] TV Mar La Paz (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5fc584f3f19c9.streamlock.net%2Ftvmarlapaz%2Fsmil%3Atvmarlapaz.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="NueveTV.mx@SD" tvg-logo="https://i.imgur.com/3fzB7zY.png" group-title="General",[551ms] Nueve TV (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca9af4645e15.streamlock.net%2Fnuevetv%2Fvideonuevetv%2F.m3u8
-#EXTINF:-1 tvg-id="8NTV.mx@SD" tvg-logo="https://i.imgur.com/7ecgGIG.png" group-title="General",[553ms] 8NTV (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F60417ddeaf0d9.streamlock.net%2Fntv%2Fvideontv%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@North" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Animation;Kids",[556ms] Disney Channel Latin America North (576p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F138.121.15.230%3A9002%2FDISNEY-CHANNEL%2Findex.m3u8
-#EXTINF:-1 tvg-id="NationalGeographic.mx@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Documentary",[558ms] National Geographic (Mexico) (1080p)
+#EXTINF:-1 tvg-id="NationalGeographic.mx@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Documentary",[576ms] National Geographic (Mexico) (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F138.121.15.230%3A9002%2FNAT-GEO%2Findex.m3u8
-#EXTINF:-1 tvg-id="ITVDeportes.mx@SD" tvg-logo="https://iili.io/J1kV1Bn.png" group-title="Entertainment;Sports",[562ms] ITV Deportes (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fthm-it-roku.otteravision.com%2Fthm%2Fit%2Fit.m3u8
-#EXTINF:-1 tvg-id="TVUG.mx@SD" tvg-logo="https://i.imgur.com/pxkDpTU.jpeg" group-title="Education",[563ms] TV UG (1080p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca3e84a76d30.streamlock.net%2Funiversidadgto%2Fvideouniversidadgto%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="GoldenPlus.mx@SD" tvg-logo="https://i.imgur.com/OOEkyM2.png" group-title="Undefined",[565ms] Golden Plus (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F45.5.118.152%3A8000%2Fplay%2Fa03p%2Findex.m3u8
-#EXTINF:-1 tvg-id="LoboTV.mx@SD" tvg-logo="https://i.imgur.com/3fA50RJ.png" group-title="Music",[572ms] Lobo TV (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca3e84a76d30.streamlock.net%2Ftvlobo%2Fvideotvlobo%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TVPLosMochis.mx@SD" tvg-logo="https://i.imgur.com/uX1S3kt.png" group-title="General",[574ms] TVP Los Mochis (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca3e84a76d30.streamlock.net%2Fgpacifico2%2Fmochis.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Canal5.mx@XETTDT" tvg-logo="https://i.imgur.com/cBC2Jre.png" group-title="General",[577ms] Canal 5 (Mexico) XET-TDT (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F45.5.118.152%3A8000%2Fplay%2Fa03i%2Findex.m3u8
-#EXTINF:-1 tvg-id="TVPMazatlan.mx@SD" tvg-logo="https://i.imgur.com/uX1S3kt.png" group-title="General",[581ms] TVP Mazatlan (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca3e84a76d30.streamlock.net%2Fgpacifico4%2Fsmil%3Amazatlan.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TVLobo.mx@SD" tvg-logo="https://i.imgur.com/q9p1Spj.png" group-title="Undefined",[586ms] TV Lobo (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca9af4645e15.streamlock.net%2Flobodurango%2Fvideolobodurango%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TVPCuliacan.mx@SD" tvg-logo="https://i.imgur.com/uX1S3kt.png" group-title="General",[590ms] TVP Culiacan (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="TVPCuliacan.mx@SD" tvg-logo="https://i.imgur.com/uX1S3kt.png" group-title="General",[577ms] TVP Culiacan (720p) [Not 24/7]
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca3e84a76d30.streamlock.net%2Fgpacifico1%2Fsmil%3Agpculiacan.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Canal33Tijuana.mx@SD" tvg-logo="https://iili.io/JCt1Nbn.png" group-title="General;News",[593ms] Canal 33 Tijuana (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5f2c1b0d880e5.streamlock.net%2Fcanal33tijuana%2Fvideocanal33tijuana%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Panico.mx@SD" tvg-logo="https://i.imgur.com/XOJzlfS.png" group-title="Undefined",[598ms] Panico (576p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F181.78.8.199%3A8000%2Fplay%2Fa0bt%2Findex.m3u8
-#EXTINF:-1 tvg-id="Bandamax.mx@SD" tvg-logo="https://i.imgur.com/4DfnOTA.png" group-title="Music",[602ms] Bandamax (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F181.78.106.127%3A5000%2Fplay%2Fca064%2Findex.m3u8
-#EXTINF:-1 tvg-id="AntenaTV.mx@SD" tvg-logo="https://i.imgur.com/1sAgSME.png" group-title="General",[622ms] Antena TV (1080p)
+#EXTINF:-1 tvg-id="CanalParlamentodelCongresodeJalisco.mx@SD" tvg-logo="https://i.imgur.com/fLpkHfZ.png" group-title="Legislative",[580ms] Canal Parlamento del Congreso de Jalisco (720p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F60417ddeaf0d9.streamlock.net%2Fsrtc%2Fsmil%3Asrtc.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="LoboTV.mx@SD" tvg-logo="https://i.imgur.com/3fA50RJ.png" group-title="Music",[580ms] Lobo TV (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca3e84a76d30.streamlock.net%2Ftvlobo%2Fvideotvlobo%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ITVDeportes.mx@SD" tvg-logo="https://iili.io/J1kV1Bn.png" group-title="Entertainment;Sports",[581ms] ITV Deportes (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fthm-it-roku.otteravision.com%2Fthm%2Fit%2Fit.m3u8
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@North" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Animation;Kids",[583ms] Disney Channel Latin America North (576p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F138.121.15.230%3A9002%2FDISNEY-CHANNEL%2Findex.m3u8
+#EXTINF:-1 tvg-id="AntenaTV.mx@SD" tvg-logo="https://i.imgur.com/1sAgSME.png" group-title="General",[587ms] Antena TV (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ca9af4645e15.streamlock.net%2Fgrd%2Fvideogrd%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Canal26.mx@SD" tvg-logo="https://i.imgur.com/PAvnVN9.png" group-title="Undefined",[647ms] Canal 26 (Mexico) (1080p)
+#EXTINF:-1 tvg-id="Canal33Tijuana.mx@SD" tvg-logo="https://iili.io/JCt1Nbn.png" group-title="General;News",[591ms] Canal 33 Tijuana (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5f2c1b0d880e5.streamlock.net%2Fcanal33tijuana%2Fvideocanal33tijuana%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ClaroCinema.mx@SD" tvg-logo="https://i.imgur.com/SOLGQxQ.jpg" group-title="Movies",[594ms] Claro Cinema (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F45.171.64.30%3A6060%2Fplay%2Fa039%2Findex.m3u8
+#EXTINF:-1 tvg-id="Bandamax.mx@SD" tvg-logo="https://i.imgur.com/4DfnOTA.png" group-title="Music",[600ms] Bandamax (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F181.78.106.127%3A5000%2Fplay%2Fca064%2Findex.m3u8
+#EXTINF:-1 tvg-id="Canal26.mx@SD" tvg-logo="https://i.imgur.com/PAvnVN9.png" group-title="Undefined",[613ms] Canal 26 (Mexico) (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5fe2654d6127d.streamlock.net%2Ftelemetrika3%2F_definst_%2Fvideotelemetrika3%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="MultimediosSaltillo.mx@SD" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="General",[663ms] Multimedios Saltillo (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F5d5d51a4e9a40e25f4a0332c.m3u8
-#EXTINF:-1 tvg-id="MultimediosLaguna.mx@SD" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="General",[673ms] Multimedios Laguna (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F57bf686a61ff39e1085d43e1.m3u8
-#EXTINF:-1 tvg-id="EstrellaNews.us@SD" tvg-logo="https://i.imgur.com/HRrkhLq.png" group-title="News",[679ms] Estrella News (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Festrella-news-oando.amagi.tv%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TELE6.bo@SD" tvg-logo="https://i.imgur.com/p7tt72X.png" group-title="General",[681ms] TELE 6 (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F183.giatvcdn.com%2Fssh101%2Fssh101%2Ftele6%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="MultimediosGuadalajara.mx@SD" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="General",[685ms] Multimedios Guadalajara (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F5c54d38ca392a5119bb0aa0d.m3u8
-#EXTINF:-1 tvg-id="MultimediosCiudadJuarez.mx@SD" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="General",[687ms] Multimedios Ciudad Juarez (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F5d9e440d675235586a92be7f.m3u8
-#EXTINF:-1 tvg-id="ElChavoTV.mx@HD" tvg-logo="https://gia.tv/streams/pptv/211465.png" group-title="Kids",[697ms] El Chavo TV (720p)
+#EXTINF:-1 tvg-id="UMTV.mx@SD" tvg-logo="https://i.imgur.com/sjxVdPh.png" group-title="Undefined",[648ms] UMTV (1080p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F60417ddeaf0d9.streamlock.net%2Fmontemorelos%2Fvideomontemorelos%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="Canal10Durango.mx@SD" tvg-logo="https://i.imgur.com/H34quHQ.png" group-title="Undefined",[662ms] Canal 10 Durango (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5e50264bd6766.streamlock.net%2Fcanal10durango%2Fvideocanal10durango%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ElChavoTV.mx@HD" tvg-logo="https://gia.tv/streams/pptv/211465.png" group-title="Kids",[668ms] El Chavo TV (720p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F183.giatvcdn.com%2Fgiatvplayout7%2Fgiatv-211465%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="RCGTV.mx@SD" tvg-logo="https://i.imgur.com/kYtAR26.png" group-title="Undefined",[697ms] RCG TV (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fvideo1.getstreamhosting.com%3A1936%2F8172%2F8172%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Teleritmo.mx@SD" tvg-logo="https://i.imgur.com/9s380Bz.png" group-title="Undefined",[704ms] Teleritmo (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F57b4dc126338448314449d0c.m3u8
-#EXTINF:-1 tvg-id="MultimediosPuebla.mx@SD" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="General",[707ms] Multimedios Puebla (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="MultimediosPuebla.mx@SD" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="General",[676ms] Multimedios Puebla (720p) [Not 24/7]
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F5d56ed29c92dd106ff01543b.m3u8
-#EXTINF:-1 tvg-id="EstrellaTV.us@SD" tvg-logo="https://i.imgur.com/IZxjnyp.png" group-title="Entertainment",[725ms] Estrella TV (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Festrellatv-oando.amagi.tv%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="MultimediosBajio.mx@SD" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="General",[739ms] Multimedios Bajio (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="MultimediosSaltillo.mx@SD" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="General",[677ms] Multimedios Saltillo (720p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F5d5d51a4e9a40e25f4a0332c.m3u8
+#EXTINF:-1 tvg-id="Teleritmo.mx@SD" tvg-logo="https://i.imgur.com/9s380Bz.png" group-title="Undefined",[685ms] Teleritmo (720p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F57b4dc126338448314449d0c.m3u8
+#EXTINF:-1 tvg-id="MultimediosBajio.mx@SD" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="General",[691ms] Multimedios Bajio (720p) [Not 24/7]
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F5d4b0fec848918070128c8cb.m3u8
-#EXTINF:-1 tvg-id="LasEstrellas.mx@SD" tvg-logo="https://i.imgur.com/g5ShxZ7.png" group-title="General",[744ms] Las Estrellas (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fchannel01-onlymex.akamaized.net%2Fhls%2Flive%2F2022749%2Fevent01%2Findex.m3u8
-#EXTINF:-1 tvg-id="PopcornCentral.mx@SD" tvg-logo="https://i.imgur.com/ULGVjyC.png" group-title="Movies",[786ms] Popcorn Central (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Foly-ftvpc.otteravision.com%2Foly%2Fftvpc%2Fftvpc.m3u8
-#EXTINF:-1 tvg-id="PSN.mx@SD" tvg-logo="https://i.imgur.com/7i7GkSL.png" group-title="Entertainment;News",[788ms] PSN (288p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fsrspsn.live%2Flive%2Flivestream.m3u8
-#EXTINF:-1 tvg-id="SIPSETV81.mx@SD" tvg-logo="https://i.imgur.com/123P7dV.png" group-title="General",[797ms] SIPSE TV 8.1 (1080p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fwebprod.sipse.com.mx%3A8080%2Fshow%2Fmerida.m3u8
-#EXTINF:-1 tvg-id="CreaLaTV.mx@SD" tvg-logo="https://i.imgur.com/Bnjj29f.png" group-title="General",[800ms] CreaLaTV (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstream.crealatv.com%2Flive.m3u8
-#EXTINF:-1 tvg-id="NickJrLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="Kids",[821ms] Nick Jr. Latin America (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstreaming.onnethn.com%2FNICK_JR%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="SIPSETVCUN81.mx@SD" tvg-logo="https://i.imgur.com/uiTgClU.png" group-title="General",[825ms] SIPSE TVCUN 8.1 (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="RCGTV.mx@SD" tvg-logo="https://i.imgur.com/kYtAR26.png" group-title="Undefined",[698ms] RCG TV (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fvideo1.getstreamhosting.com%3A1936%2F8172%2F8172%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="MultimediosGuadalajara.mx@SD" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="General",[698ms] Multimedios Guadalajara (720p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F5c54d38ca392a5119bb0aa0d.m3u8
+#EXTINF:-1 tvg-id="MultimediosCiudadJuarez.mx@SD" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="General",[702ms] Multimedios Ciudad Juarez (720p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F5d9e440d675235586a92be7f.m3u8
+#EXTINF:-1 tvg-id="MultimediosLaguna.mx@SD" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="General",[706ms] Multimedios Laguna (720p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F57bf686a61ff39e1085d43e1.m3u8
+#EXTINF:-1 tvg-id="SIPSETVCUN81.mx@SD" tvg-logo="https://i.imgur.com/uiTgClU.png" group-title="General",[752ms] SIPSE TVCUN 8.1 (1080p) [Not 24/7]
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fwebprod.sipse.com.mx%3A8080%2Fshow%2Ftvcun.m3u8
-#EXTINF:-1 tvg-id="LifetimeLatinAmerica.us@Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="Entertainment",[827ms] Lifetime Latin America Mexico (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstreaming.onnethn.com%2FLIFETIME%2Findex.m3u8
-#EXTINF:-1 tvg-id="ImagenTV.mx@SD" tvg-logo="https://i.imgur.com/lKrRvtS.png" group-title="General",[832ms] Imagen TV (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Figd-it-runtime.otteravision.com%2Figd%2Fit%2Fit.m3u8
-#EXTINF:-1 tvg-id="VisionTelevision.mx@SD" tvg-logo="https://i.imgur.com/HV5tgcM.png" group-title="Music",[852ms] Vision Television (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fcloudvideo.servers10.com%3A8081%2F8016%2Findex.m3u8
-#EXTINF:-1 tvg-id="XHBZCTDT.mx@SD" tvg-logo="https://i.imgur.com/R3icGuG.png" group-title="General",[865ms] XHBZC-TDT (1080p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fs5.mexside.net%3A1936%2Fxhbzc81%2Fxhbzc81%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TVMigrante.mx@SD" tvg-logo="https://i.imgur.com/tVgkiJF.png" group-title="General",[865ms] TV Migrante (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fs5.mexside.net%3A1936%2Ftvmigrante%2Ftvmigrante%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Telemax.mx@XEWHTDT" tvg-logo="https://i.imgur.com/klhTyDU.png" group-title="Undefined",[875ms] Telemax (Mexico) XEWH-TDT (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fs5.mexside.net%3A1936%2Ftelemax%2Ftelemax%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="SistemaMichoacanodeTV.mx@SD" tvg-logo="https://i.imgur.com/7MXF4Fd.png" group-title="Undefined",[878ms] Sistema Michoacano de TV (1080p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fs5.mexside.net%3A1936%2Fenlinea%2Fenlinea%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="ZAZ.mx@SD" tvg-logo="" group-title="Entertainment",[880ms] ZAZ (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fcloud.fastchannel.es%2Fmic%2Fmanifiest%2Fhls%2Fzaztv%2Fzaztv.m3u8
-#EXTINF:-1 tvg-id="JusticiaTV.mx@SD" tvg-logo="https://i.imgur.com/zyAS1hk.png" group-title="Legislative",[885ms] Justicia TV (Mexico) (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flive-scjn.ovp-vivaro.digital%2Fovp-origin%2F638a22b47746d%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="ConectaTV.mx@SD" tvg-logo="https://i.imgur.com/qEk0QGa.png" group-title="Music",[888ms] Conecta TV (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstream8.mexiserver.com%3A19360%2Fconectatvx%2Fconectatvx.m3u8
-#EXTINF:-1 tvg-id="IERTBCSCanal82.mx@SD" tvg-logo="https://i.imgur.com/R3icGuG.png" group-title="Entertainment",[889ms] IERTBCS Canal 8.2 (1080p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fs5.mexside.net%3A1936%2Fxhbzc82%2Fxhbzc82%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="XHFGLTDT.mx@SD" tvg-logo="https://i.imgur.com/9ZXCQvy.png" group-title="General",[920ms] XHFGL-TDT (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstream.ontvmx.com%2Fontv%2FWn3jgo4UYNSmwRDIev%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="MyTimeMovieNetwork.mx@SD" tvg-logo="https://i.imgur.com/pw4NZK1.png" group-title="Movies",[932ms] MyTime Movie Network (Mexico) (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fappletree-mytime-samsungmexico.amagi.tv%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TeleplaySureste.mx@SD" tvg-logo="https://i.imgur.com/MeV5N08.png" group-title="Entertainment",[941ms] Teleplay Sureste (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fplayer.tvstream.mx%2Flivestream%2Fteleplay%2Flivehd%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="EstrellaGames.us@SD" tvg-logo="https://i.imgur.com/Z52nEnH.png" group-title="Entertainment;Family",[948ms] Estrella Games (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Festrella-games-oando.amagi.tv%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="B15Zacatecas.mx@SD" tvg-logo="https://i.imgur.com/kaUhEQy.png" group-title="General",[960ms] B15 Zacatecas (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fs5.mexside.net%3A1936%2Fenvio2%2Fenvio2%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="XHUNESTDT.mx@SD" tvg-logo="https://i.imgur.com/LbZkdca.png" group-title="Education",[972ms] XHUNES-TDT (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Ftv91.hostingnuclear.com%3A19360%2Fxhunestv%2Fxhunestv.m3u8
-#EXTINF:-1 tvg-id="AztecaUno.mx@Plus1" tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="General",[984ms] Azteca Uno +1 (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fazt-oo.otteravision.com%2Fout%2Fv1%2Fda53d7d388be437e92bf8f464018eb48%2Findex.m3u8
-#EXTINF:-1 tvg-id="B15Fresnillo.mx@SD" tvg-logo="https://i.imgur.com/kaUhEQy.png" group-title="General",[1011ms] B15 Fresnillo (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fs5.mexside.net%3A1936%2Flsac%2Flsac%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="JaliscoTV.mx@SD" tvg-logo="https://i.imgur.com/N4meE8I.png" group-title="Culture;Education",[1022ms] Jalisco TV (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fvideo0.rogohosting.com%3A19360%2Fsisjalisciense%2Fsisjalisciense.m3u8
-#EXTINF:-1 tvg-id="EclipseTV.mx@SD" tvg-logo="https://i.imgur.com/GiDD8xG.jpg" group-title="General",[1058ms] Eclipse TV (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fvdo6.instainternet.com%3A3272%2Flive%2Fjobetalborezlive.m3u8
-#EXTINF:-1 tvg-id="Canal5TVCozumel.mx@SD" tvg-logo="https://i.imgur.com/0nzNMuP.jpeg" group-title="General",[1061ms] Canal 5 TV Cozumel (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fvideo0.rogohosting.com%3A19360%2Ftvcozumel%2Ftvcozumel.m3u8
-#EXTINF:-1 tvg-id="CanalOnce.mx@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png" group-title="Undefined",[1076ms] Canal Once (1080p)
+#EXTINF:-1 tvg-id="8NTV.mx@SD" tvg-logo="https://i.imgur.com/7ecgGIG.png" group-title="General",[769ms] 8NTV (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F60417ddeaf0d9.streamlock.net%2Fntv%2Fvideontv%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="CanalOnce.mx@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png" group-title="Undefined",[775ms] Canal Once (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fvivo.canaloncelive.tv%2Fsecurepkgr3%2Foncemexico%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="ILCECanal15SummaSaberes.mx@SD" tvg-logo="https://i.imgur.com/r7czgOc.png" group-title="Education",[1102ms] ILCE Canal 15 Summa Saberes (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flive-ilce.ovp-vivaro.digital%2Fovp-origin-abr%2Fngrp%3A6359ef999f3fb_all%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="GikTVMX.mx@SD" tvg-logo="https://i.imgur.com/Gwz78jZ.png" group-title="Animation;Culture;Entertainment",[1122ms] GikTVMX (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fpistream.ddns.net%2Fhls%2Fstream.m3u8
-#EXTINF:-1 tvg-id="AlcanceTV.mx@SD" tvg-logo="https://i.imgur.com/5nYjRlb.png" group-title="Religious",[1205ms] Alcance TV (Mexico) (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5bf8041cb3fed.streamlock.net%2FAlcanceTV%2FAlcanceTV%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="SICOMTelevision.mx@XHPBZCTDT" tvg-logo="https://i.imgur.com/dbJKErB.png" group-title="Undefined",[1347ms] SICOM Television XHPBZC-TDT (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5d0d1d7a6be9e.streamlock.net%2Fsicom%2Fcanal1%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TVBUAP.mx@SD" tvg-logo="https://i.imgur.com/hHrIn0r.png" group-title="Education",[1434ms] TV BUAP (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Ftvenvivo.buap.mx%2Flivestream%2Fstream%2Findex.m3u8
-#EXTINF:-1 tvg-id="MilenioTelevision.mx@SD" tvg-logo="https://i.imgur.com/TG1T5Oh.png" group-title="News",[1449ms] Milenio Television (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-652e922db4b047000825f975.m3u8
-#EXTINF:-1 tvg-id="TUDN.mx@SD" tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="Undefined",[1523ms] TUDN (Mexico) (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstreaming.alwaysdata.net%2Ftudn.php
-#EXTINF:-1 tvg-id="MultimediosMonterrey.mx@SD" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="General",[1541ms] Multimedios Monterrey (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F57b4dbf5dbbfc8f16bb63ce1.m3u8
-#EXTINF:-1 tvg-id="MultimediosCDMX.mx@SD" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="General",[1694ms] Multimedios CDMX (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F5f2d9d6ff17144074bd8a284.m3u8
-#EXTINF:-1 tvg-id="ADN40.mx@SD" tvg-logo="https://i.imgur.com/Og17U9N.png" group-title="News",[1710ms] ADN 40 (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F60b578b060947317de7b57ac.m3u8
-#EXTINF:-1 tvg-id="TeleFormula.mx@SD" tvg-logo="https://i.imgur.com/y0a0xwY.png" group-title="Undefined",[1785ms] TeleFormula (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F62f2c855f7981b5a5a2d8763.m3u8
-#EXTINF:-1 tvg-id="RTQQueretaro.mx@SD" tvg-logo="https://i.imgur.com/RRckCvf.png" group-title="Undefined",[1890ms] RTQ Queretaro (1080p)
+#EXTINF:-1 tvg-id="EstrellaGames.us@SD" tvg-logo="https://i.imgur.com/Z52nEnH.png" group-title="Entertainment;Family",[784ms] Estrella Games (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Festrella-games-oando.amagi.tv%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="VisionTelevision.mx@SD" tvg-logo="https://i.imgur.com/HV5tgcM.png" group-title="Music",[800ms] Vision Television (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fcloudvideo.servers10.com%3A8081%2F8016%2Findex.m3u8
+#EXTINF:-1 tvg-id="SIPSETV81.mx@SD" tvg-logo="https://i.imgur.com/123P7dV.png" group-title="General",[804ms] SIPSE TV 8.1 (1080p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fwebprod.sipse.com.mx%3A8080%2Fshow%2Fmerida.m3u8
+#EXTINF:-1 tvg-id="JusticiaTV.mx@SD" tvg-logo="https://i.imgur.com/zyAS1hk.png" group-title="Legislative",[810ms] Justicia TV (Mexico) (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flive-scjn.ovp-vivaro.digital%2Fovp-origin%2F638a22b47746d%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="LasEstrellas.mx@SD" tvg-logo="https://i.imgur.com/g5ShxZ7.png" group-title="General",[823ms] Las Estrellas (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fchannel01-onlymex.akamaized.net%2Fhls%2Flive%2F2022749%2Fevent01%2Findex.m3u8
+#EXTINF:-1 tvg-id="IERTBCSCanal82.mx@SD" tvg-logo="https://i.imgur.com/R3icGuG.png" group-title="Entertainment",[866ms] IERTBCS Canal 8.2 (1080p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fs5.mexside.net%3A1936%2Fxhbzc82%2Fxhbzc82%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ConectaTV.mx@SD" tvg-logo="https://i.imgur.com/qEk0QGa.png" group-title="Music",[877ms] Conecta TV (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstream8.mexiserver.com%3A19360%2Fconectatvx%2Fconectatvx.m3u8
+#EXTINF:-1 tvg-id="XHBZCTDT.mx@SD" tvg-logo="https://i.imgur.com/R3icGuG.png" group-title="General",[879ms] XHBZC-TDT (1080p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fs5.mexside.net%3A1936%2Fxhbzc81%2Fxhbzc81%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="Telemax.mx@XEWHTDT" tvg-logo="https://i.imgur.com/klhTyDU.png" group-title="Undefined",[881ms] Telemax (Mexico) XEWH-TDT (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fs5.mexside.net%3A1936%2Ftelemax%2Ftelemax%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="RTQQueretaro.mx@SD" tvg-logo="https://i.imgur.com/RRckCvf.png" group-title="Undefined",[883ms] RTQ Queretaro (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F59d39900ebfb8.streamlock.net%2Frytqrolive%2Frytqrolive%2Fchunklist.m3u8
-#EXTINF:-1 tvg-id="VBMediaTV.mx@SD" tvg-logo="https://i.imgur.com/5qlVblr.png" group-title="Entertainment",[1972ms] VB Media TV (1080p)
+#EXTINF:-1 tvg-id="TVMigrante.mx@SD" tvg-logo="https://i.imgur.com/tVgkiJF.png" group-title="General",[886ms] TV Migrante (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fs5.mexside.net%3A1936%2Ftvmigrante%2Ftvmigrante%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ILCECanal15SummaSaberes.mx@SD" tvg-logo="https://i.imgur.com/r7czgOc.png" group-title="Education",[890ms] ILCE Canal 15 Summa Saberes (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flive-ilce.ovp-vivaro.digital%2Fovp-origin-abr%2Fngrp%3A6359ef999f3fb_all%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="EstrellaTV.us@SD" tvg-logo="https://i.imgur.com/IZxjnyp.png" group-title="Entertainment",[891ms] Estrella TV (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Festrellatv-oando.amagi.tv%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="CreaLaTV.mx@SD" tvg-logo="https://i.imgur.com/Bnjj29f.png" group-title="General",[892ms] CreaLaTV (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstream.crealatv.com%2Flive.m3u8
+#EXTINF:-1 tvg-id="SistemaMichoacanodeTV.mx@SD" tvg-logo="https://i.imgur.com/7MXF4Fd.png" group-title="Undefined",[908ms] Sistema Michoacano de TV (1080p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fs5.mexside.net%3A1936%2Fenlinea%2Fenlinea%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="EstrellaNews.us@SD" tvg-logo="https://i.imgur.com/HRrkhLq.png" group-title="News",[913ms] Estrella News (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Festrella-news-oando.amagi.tv%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="PopcornCentral.mx@SD" tvg-logo="https://i.imgur.com/ULGVjyC.png" group-title="Movies",[916ms] Popcorn Central (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Foly-ftvpc.otteravision.com%2Foly%2Fftvpc%2Fftvpc.m3u8
+#EXTINF:-1 tvg-id="AztecaUno.mx@Plus1" tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="General",[916ms] Azteca Uno +1 (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fazt-oo.otteravision.com%2Fout%2Fv1%2Fda53d7d388be437e92bf8f464018eb48%2Findex.m3u8
+#EXTINF:-1 tvg-id="TeleUV.mx@SD" tvg-logo="https://i.imgur.com/8MdUH69.jpeg" group-title="Education",[920ms] Tele UV [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F58fe359775f31.streamlock.net%2Ftvuv%2FmyStream%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="XHUNESTDT.mx@SD" tvg-logo="https://i.imgur.com/LbZkdca.png" group-title="Education",[952ms] XHUNES-TDT (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Ftv91.hostingnuclear.com%3A19360%2Fxhunestv%2Fxhunestv.m3u8
+#EXTINF:-1 tvg-id="GikTVMX.mx@SD" tvg-logo="https://i.imgur.com/Gwz78jZ.png" group-title="Animation;Culture;Entertainment",[975ms] GikTVMX (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fpistream.ddns.net%2Fhls%2Fstream.m3u8
+#EXTINF:-1 tvg-id="MyTimeMovieNetwork.mx@SD" tvg-logo="https://i.imgur.com/pw4NZK1.png" group-title="Movies",[976ms] MyTime Movie Network (Mexico) (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fappletree-mytime-samsungmexico.amagi.tv%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="CaliforniaMediosTV.mx@SD" tvg-logo="https://i.imgur.com/IDvpRNI.png" group-title="General",[1017ms] California Medios TV (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fs5.mexside.net%3A1936%2Fmedios%2Fmedios%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="NickJrLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="Kids",[1017ms] Nick Jr. Latin America (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstreaming.onnethn.com%2FNICK_JR%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="JaliscoTV.mx@SD" tvg-logo="https://i.imgur.com/N4meE8I.png" group-title="Culture;Education",[1021ms] Jalisco TV (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fvideo0.rogohosting.com%3A19360%2Fsisjalisciense%2Fsisjalisciense.m3u8
+#EXTINF:-1 tvg-id="B15Zacatecas.mx@SD" tvg-logo="https://i.imgur.com/kaUhEQy.png" group-title="General",[1028ms] B15 Zacatecas (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fs5.mexside.net%3A1936%2Fenvio2%2Fenvio2%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="LifetimeLatinAmerica.us@Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="Entertainment",[1037ms] Lifetime Latin America Mexico (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstreaming.onnethn.com%2FLIFETIME%2Findex.m3u8
+#EXTINF:-1 tvg-id="B15Fresnillo.mx@SD" tvg-logo="https://i.imgur.com/kaUhEQy.png" group-title="General",[1042ms] B15 Fresnillo (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fs5.mexside.net%3A1936%2Flsac%2Flsac%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ZAZ.mx@SD" tvg-logo="" group-title="Entertainment",[1042ms] ZAZ (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fcloud.fastchannel.es%2Fmic%2Fmanifiest%2Fhls%2Fzaztv%2Fzaztv.m3u8
+#EXTINF:-1 tvg-id="TeleplaySureste.mx@SD" tvg-logo="https://i.imgur.com/MeV5N08.png" group-title="Entertainment",[1043ms] Teleplay Sureste (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fplayer.tvstream.mx%2Flivestream%2Fteleplay%2Flivehd%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="EclipseTV.mx@SD" tvg-logo="https://i.imgur.com/GiDD8xG.jpg" group-title="General",[1132ms] Eclipse TV (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fvdo6.instainternet.com%3A3272%2Flive%2Fjobetalborezlive.m3u8
+#EXTINF:-1 tvg-id="Canal5TVCozumel.mx@SD" tvg-logo="https://i.imgur.com/0nzNMuP.jpeg" group-title="General",[1156ms] Canal 5 TV Cozumel (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fvideo0.rogohosting.com%3A19360%2Ftvcozumel%2Ftvcozumel.m3u8
+#EXTINF:-1 tvg-id="VBMediaTV.mx@SD" tvg-logo="https://i.imgur.com/5qlVblr.png" group-title="Entertainment",[1191ms] VB Media TV (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fcapomo01-enitv.eninetworks.com%2Flocales_vbmedia_publico%2Findex.m3u8
+#EXTINF:-1 tvg-id="MilenioTelevision.mx@SD" tvg-logo="https://i.imgur.com/TG1T5Oh.png" group-title="News",[1208ms] Milenio Television (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-652e922db4b047000825f975.m3u8
+#EXTINF:-1 tvg-id="AlcanceTV.mx@SD" tvg-logo="https://i.imgur.com/5nYjRlb.png" group-title="Religious",[1267ms] Alcance TV (Mexico) (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5bf8041cb3fed.streamlock.net%2FAlcanceTV%2FAlcanceTV%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="TELE6.bo@SD" tvg-logo="https://i.imgur.com/p7tt72X.png" group-title="General",[1349ms] TELE 6 (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F183.giatvcdn.com%2Fssh101%2Fssh101%2Ftele6%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@North" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Animation;Kids",[1360ms] Disney Jr. Latin America (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F190.14.10.19%3A16000%2Fplay%2Fa02d%2Findex.m3u8
+#EXTINF:-1 tvg-id="SICOMTelevision.mx@XHPBZCTDT" tvg-logo="https://i.imgur.com/dbJKErB.png" group-title="Undefined",[1380ms] SICOM Television XHPBZC-TDT (720p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5d0d1d7a6be9e.streamlock.net%2Fsicom%2Fcanal1%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="Tooncast.us@Panregional" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Animation;Kids",[1402ms] Tooncast (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F45.184.109.10%2Flive%2F69393EAE6ADBC65A68F942022362A202%2F69.m3u8
+#EXTINF:-1 tvg-id="MultimediosMonterrey.mx@SD" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="General",[1547ms] Multimedios Monterrey (720p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F57b4dbf5dbbfc8f16bb63ce1.m3u8
+#EXTINF:-1 tvg-id="TUDN.mx@SD" tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="Undefined",[1553ms] TUDN (Mexico) (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstreaming.alwaysdata.net%2Ftudn.php
+#EXTINF:-1 tvg-id="TVBUAP.mx@SD" tvg-logo="https://i.imgur.com/hHrIn0r.png" group-title="Education",[1797ms] TV BUAP (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Ftvenvivo.buap.mx%2Flivestream%2Fstream%2Findex.m3u8
+#EXTINF:-1 tvg-id="MultimediosCDMX.mx@SD" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="General",[1912ms] Multimedios CDMX (720p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F5f2d9d6ff17144074bd8a284.m3u8
+#EXTINF:-1 tvg-id="ADN40.mx@SD" tvg-logo="https://i.imgur.com/Og17U9N.png" group-title="News",[1944ms] ADN 40 (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F60b578b060947317de7b57ac.m3u8
+#EXTINF:-1 tvg-id="TeleFormula.mx@SD" tvg-logo="https://i.imgur.com/y0a0xwY.png" group-title="Undefined",[1989ms] TeleFormula (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmdstrm.com%2Flive-stream-playlist%2F62f2c855f7981b5a5a2d8763.m3u8
+#EXTINF:-1 tvg-id="XHFGLTDT.mx@SD" tvg-logo="https://i.imgur.com/9ZXCQvy.png" group-title="General",[2218ms] XHFGL-TDT (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstream.ontvmx.com%2Fontv%2FWn3jgo4UYNSmwRDIev%2Fplaylist.m3u8
