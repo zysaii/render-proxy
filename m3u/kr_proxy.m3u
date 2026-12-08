@@ -1,86 +1,88 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="TVChosun2.kr@SD" tvg-logo="https://i.imgur.com/Ev5JoBJ.png" http-referrer="http://broadcast.tvchosun.com/onair/on2.cstv" group-title="Undefined",[116ms] TV Chosun 2 (720p)
-#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on2.cstv
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fonair2.cdn.tvchosun.com%2Forigin2%2F_definst_%2Ftvchosun_s3%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="NHTV.kr@SD" tvg-logo="https://i.imgur.com/DfECkgB.png" group-title="Entertainment",[167ms] NHTV (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fnonghyup.flive.skcdn.com%2Fnonghyup%2F_definst_%2Fnhlive%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="HLDQDTV.kr@SD" tvg-logo="https://i.imgur.com/byss0Ld.png" group-title="General",[217ms] HLDQ-DTV (406p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F61.85.197.53%3A1935%2Fjtv_live%2FmyStream%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TVChosun.kr@SD" tvg-logo="https://i.imgur.com/62EwaCG.png" http-referrer="http://broadcast.tvchosun.com/onair/on.cstv" group-title="General",[218ms] TV Chosun (720p)
-#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on.cstv
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fonair.cdn.tvchosun.com%2Forigin1%2F_definst_%2Ftvchosun_s1%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="HLAODTV.kr@SD" tvg-logo="https://i.imgur.com/uR0gScb.png" group-title="General",[236ms] HLAO-DTV (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F211.33.246.4%3A32954%2Fcj_live%2FmyStream.sdp%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="MNBWorld.mn@SD" tvg-logo="https://www.mongolsat.mn/assets/img/channel/22.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="General",[257ms] MNB World (1080p)
+#EXTINF:-1 tvg-id="MNBWorld.mn@SD" tvg-logo="https://www.mongolsat.mn/assets/img/channel/22.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="General",[201ms] MNB World (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fcdn4.skygo.mn%2Flive%2Fdisk1%2FMNB_World%2FDASH-FTA%2FMNB_World.mpd
-#EXTINF:-1 tvg-id="CJOnStylePlus.kr@SD" tvg-logo="https://i.imgur.com/OYmOL20.png" group-title="Shop",[264ms] CJ OnStyle+ (540p)
+#EXTINF:-1 tvg-id="CJOnStylePlus.kr@SD" tvg-logo="https://i.imgur.com/OYmOL20.png" group-title="Shop",[232ms] CJ OnStyle+ (540p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flive-ch2.cjonstyle.net%2Fcjosplus%2Flive2%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="HomeShopping.kr@SD" tvg-logo="https://i.imgur.com/IcexRXG.png" group-title="Shop",[267ms] Home & Shopping (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fs28.qtcdn.co.kr%2Fmedia%2FliveM3U8%2Fidx%2F518045142%2Fenc%2F1860408350%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="GSShop.kr@SD" tvg-logo="https://i.imgur.com/F7QDbEy.png" group-title="Shop",[268ms] GS Shop (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fgstv-gsshop.gsshop.com%2Fgsshop_hd%2Fgsshop_hd.stream%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="GugbangTV.kr@SD" tvg-logo="https://i.imgur.com/f1tz5fg.png" group-title="News",[276ms] Gugbang TV (1080p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fmediaworks.dema.mil.kr%3A1935%2Flive_edge%2Fcudo.sdp%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="WShopping.kr@SD" tvg-logo="https://i.imgur.com/hfXjVJd.png" group-title="Shop",[288ms] W Shopping (720p)
+#EXTINF:-1 tvg-id="WShopping.kr@SD" tvg-logo="https://i.imgur.com/hfXjVJd.png" group-title="Shop",[237ms] W Shopping (720p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fliveout.catenoid.net%2Flive-05-wshopping%2Fwshopping_1500k%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="GSMyShop.kr@SD" tvg-logo="https://i.imgur.com/ETPQwui.png" group-title="Shop",[298ms] GS My Shop (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fgstv-myshop.gsshop.com%2Fmyshop_hd%2Fmyshop_hd.stream%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="HLAWDTV.kr@SD" tvg-logo="https://i.imgur.com/nqRWpUu.png" group-title="General",[311ms] HLAW-DTV (360p) [Not 24/7]
+#EXTINF:-1 tvg-id="HLDQDTV.kr@SD" tvg-logo="https://i.imgur.com/byss0Ld.png" group-title="General",[252ms] HLDQ-DTV (406p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F61.85.197.53%3A1935%2Fjtv_live%2FmyStream%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="NHTV.kr@SD" tvg-logo="https://i.imgur.com/DfECkgB.png" group-title="Entertainment",[252ms] NHTV (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fnonghyup.flive.skcdn.com%2Fnonghyup%2F_definst_%2Fnhlive%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="HomeShopping.kr@SD" tvg-logo="https://i.imgur.com/IcexRXG.png" group-title="Shop",[263ms] Home & Shopping (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fs28.qtcdn.co.kr%2Fmedia%2FliveM3U8%2Fidx%2F518045142%2Fenc%2F1860408350%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="GugbangTV.kr@SD" tvg-logo="https://i.imgur.com/f1tz5fg.png" group-title="News",[300ms] Gugbang TV (1080p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fmediaworks.dema.mil.kr%3A1935%2Flive_edge%2Fcudo.sdp%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="HLAODTV.kr@SD" tvg-logo="https://i.imgur.com/uR0gScb.png" group-title="General",[305ms] HLAO-DTV (720p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F211.33.246.4%3A32954%2Fcj_live%2FmyStream.sdp%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="HLAWDTV.kr@SD" tvg-logo="https://i.imgur.com/nqRWpUu.png" group-title="General",[308ms] HLAW-DTV (360p) [Not 24/7]
 https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fandong.webcasting.co.kr%2Flive%2Fmbc%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="GongyoungHomeShopping.kr@SD" tvg-logo="https://i.imgur.com/YL3rpd7.png" group-title="Shop",[328ms] Gongyoung Home Shopping (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fetv.publichs.com%2Flive5.stream%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="HLAMDTV.kr@SD" tvg-logo="https://i.imgur.com/5oraHc0.png" group-title="General",[362ms] HLAM-DTV (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fvod.mpmbc.co.kr%3A1935%2Flive%2Fencoder-tv%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="OUN.kr@SD" tvg-logo="https://i.imgur.com/7s6JtcU.png" group-title="Education",[392ms] OUN (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flive.knou.ac.kr%2Fknou1%2Flive1%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="HyundaiHomeShoppingPlusShop.kr@SD" tvg-logo="https://i.imgur.com/DoNOuZE.png" group-title="Shop",[394ms] Hyundai Home Shopping + Shop (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fdtvstreaming.hyundaihmall.com%2Fnewcjp3%2F_definst_%2Fnewcjpstream.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="HLCQDTV.kr@SD" tvg-logo="https://i.imgur.com/HCbvAiM.png" group-title="General",[398ms] HLCQ-DTV (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fns1.tjmbc.co.kr%2Flive%2FmyStream.sdp%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="HLCTDTV.kr@SD" tvg-logo="https://i.imgur.com/LlYQR8m.png" group-title="General",[401ms] HLCT-DTV (480p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ee1ec6f32118.streamlock.net%2Flive%2Flivetv%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="ShoppingNT.kr@SD" tvg-logo="https://i.imgur.com/BgbJp5X.png" group-title="Shop",[407ms] Shopping NT (720p)
+#EXTINF:-1 tvg-id="ShoppingNT.kr@SD" tvg-logo="https://i.imgur.com/BgbJp5X.png" group-title="Shop",[334ms] Shopping NT (720p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flive.shoppingntmall.com%2Flive%2F10011.m3u8
-#EXTINF:-1 tvg-id="KTV.kr@SD" tvg-logo="https://i.ibb.co/WkrLDJW/Screenshot-20230714-135036-removebg-preview.png" group-title="Legislative;News",[417ms] KTV (South Korea) (1080p)
+#EXTINF:-1 tvg-id="GSMyShop.kr@SD" tvg-logo="https://i.imgur.com/ETPQwui.png" group-title="Shop",[339ms] GS My Shop (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fgstv-myshop.gsshop.com%2Fmyshop_hd%2Fmyshop_hd.stream%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="GongyoungHomeShopping.kr@SD" tvg-logo="https://i.imgur.com/YL3rpd7.png" group-title="Shop",[351ms] Gongyoung Home Shopping (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fetv.publichs.com%2Flive5.stream%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="KTV.kr@SD" tvg-logo="https://i.ibb.co/WkrLDJW/Screenshot-20230714-135036-removebg-preview.png" group-title="Legislative;News",[369ms] KTV (South Korea) (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fhlive.ktv.go.kr%2Flive%2Fklive_h.stream%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="ShinsegaeTVShopping.kr@SD" tvg-logo="https://i.imgur.com/Hq3yjqA.png" group-title="Shop",[425ms] Shinsegae TV Shopping (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fliveout.catenoid.net%2Flive-02-shinsegaetvshopping%2Fshinsegaetvshopping_720p%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TBSTV.kr@SD" tvg-logo="https://i.imgur.com/iOnWS6V.png" group-title="Undefined",[457ms] TBS TV (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fcdntv.tbs.seoul.kr%2Ftbs%2Ftbs_tv_web.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="BBSTV.kr@SD" tvg-logo="https://i.imgur.com/01UmXRe.png" group-title="Religious",[484ms] BBS TV (South Korea) (1080p)
+#EXTINF:-1 tvg-id="TVChosun.kr@SD" tvg-logo="https://i.imgur.com/62EwaCG.png" http-referrer="http://broadcast.tvchosun.com/onair/on.cstv" group-title="General",[372ms] TV Chosun (720p)
+#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on.cstv
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fonair.cdn.tvchosun.com%2Forigin1%2F_definst_%2Ftvchosun_s1%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="BBSTV.kr@SD" tvg-logo="https://i.imgur.com/01UmXRe.png" group-title="Religious",[373ms] BBS TV (South Korea) (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fbbstv.clouducs.com%3A1935%2Fbbstv-live%2Flivestream%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="HLATDTV.kr@SD" tvg-logo="https://i.imgur.com/3VSuYsn.png" group-title="General",[505ms] HLAT-DTV (1080p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5c3639aa99149.streamlock.net%2Flive_TV%2Ftv%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="KCTV.kr@SD" tvg-logo="https://i.imgur.com/IHkZpaI.png" group-title="General",[534ms] KCTV (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F119.77.96.184%3A1935%2Fchn05%2Fchn05%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="HLAJDTV.kr@SD" tvg-logo="https://i.imgur.com/JM4rxGU.png" group-title="General",[542ms] HLAJ-DTV (352p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fwowza.jejumbc.com%2Flive%2Ftv_jejumbc%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="HLANDTV.kr@SD" tvg-logo="https://i.imgur.com/lthyx2P.png" group-title="General",[549ms] HLAN-DTV (480p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstream.chmbc.co.kr%2FTV%2FmyStream%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="GugakTV.kr@SD" tvg-logo="https://i.imgur.com/Ey7Htm8.png" group-title="Music",[600ms] Gugak TV (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmgugaklive.nowcdn.co.kr%2Fgugakvideo%2Fgugakvideo.stream%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="CJOnStyle.kr@SD" tvg-logo="https://i.imgur.com/JiSfEBv.png" group-title="Shop",[707ms] CJ OnStyle (540p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flive-ch1.cjonstyle.net%2Fcjmalllive%2Fstream2%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="General;News",[729ms] Arirang TV (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Famdlive-ch01.ctnd.com.edgesuite.net%2Farirang_1ch%2Fsmil%3Aarirang_1ch.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="RUTCTV.kr@SD" tvg-logo="https://i.ibb.co/yPDhKBp/rutc-logo.jpg" group-title="Religious",[733ms] RUTC TV (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fd26sxnc75smwvh.cloudfront.net%2Flivehttporigin%2Frutclive_720p2.stream%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FGTV.kr@SD" tvg-logo="https://i.ibb.co/crxz0fd/yfgc-hearder-logo.png" group-title="Religious",[734ms] FGTV (South Korea) (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Ffgtvlive.fgtv.com%2Fsmil%3Afgtv.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="LotteHomeShopping.kr@SD" tvg-logo="https://i.imgur.com/dJeNehc.png" group-title="Shop",[849ms] Lotte Home Shopping (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fpchlslivesw.lotteimall.com%2Flive%2Flivestream%2Flotteimalllive_mp4.m3u8
-#EXTINF:-1 tvg-id="GCN.kr@SD" tvg-logo="https://i.imgur.com/yzwtMOC.png" group-title="Religious",[861ms] GCN (720p)
+#EXTINF:-1 tvg-id="HLCQDTV.kr@SD" tvg-logo="https://i.imgur.com/HCbvAiM.png" group-title="General",[387ms] HLCQ-DTV (720p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fns1.tjmbc.co.kr%2Flive%2FmyStream.sdp%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="OUN.kr@SD" tvg-logo="https://i.imgur.com/7s6JtcU.png" group-title="Education",[389ms] OUN (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flive.knou.ac.kr%2Fknou1%2Flive1%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="HyundaiHomeShoppingPlusShop.kr@SD" tvg-logo="https://i.imgur.com/DoNOuZE.png" group-title="Shop",[397ms] Hyundai Home Shopping + Shop (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fdtvstreaming.hyundaihmall.com%2Fnewcjp3%2F_definst_%2Fnewcjpstream.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="TBSTV.kr@SD" tvg-logo="https://i.imgur.com/iOnWS6V.png" group-title="Undefined",[397ms] TBS TV (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fcdntv.tbs.seoul.kr%2Ftbs%2Ftbs_tv_web.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="TVChosun2.kr@SD" tvg-logo="https://i.imgur.com/Ev5JoBJ.png" http-referrer="http://broadcast.tvchosun.com/onair/on2.cstv" group-title="Undefined",[403ms] TV Chosun 2 (720p)
+#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on2.cstv
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fonair2.cdn.tvchosun.com%2Forigin2%2F_definst_%2Ftvchosun_s3%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="GCN.kr@SD" tvg-logo="https://i.imgur.com/yzwtMOC.png" group-title="Religious",[417ms] GCN (720p)
 https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fliveko24-manminglobal3.ktcdn.co.kr%2Fliveko24%2Fgcnko_1300k.stream%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="LotteOneTV.kr@SD" tvg-logo="https://i.imgur.com/bXe7tYE.png" group-title="Shop",[1005ms] Lotte OneTV (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fonetvhlslive.lotteimall.com%2Flotteonetvlive%2Flotteonetvlive.mp4.m3u8
-#EXTINF:-1 tvg-id="ArirangRadio.kr@SD" tvg-logo="https://i.imgur.com/dtfiG9k.png" group-title="General",[1009ms] Arirang Radio (720p)
+#EXTINF:-1 tvg-id="GSShop.kr@SD" tvg-logo="https://i.imgur.com/F7QDbEy.png" group-title="Shop",[441ms] GS Shop (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fgstv-gsshop.gsshop.com%2Fgsshop_hd%2Fgsshop_hd.stream%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="HLCTDTV.kr@SD" tvg-logo="https://i.imgur.com/LlYQR8m.png" group-title="General",[448ms] HLCT-DTV (480p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ee1ec6f32118.streamlock.net%2Flive%2Flivetv%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="HLAMDTV.kr@SD" tvg-logo="https://i.imgur.com/5oraHc0.png" group-title="General",[468ms] HLAM-DTV (720p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fvod.mpmbc.co.kr%3A1935%2Flive%2Fencoder-tv%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ShinsegaeTVShopping.kr@SD" tvg-logo="https://i.imgur.com/Hq3yjqA.png" group-title="Shop",[483ms] Shinsegae TV Shopping (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fliveout.catenoid.net%2Flive-02-shinsegaetvshopping%2Fshinsegaetvshopping_720p%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ArirangRadio.kr@SD" tvg-logo="https://i.imgur.com/dtfiG9k.png" group-title="General",[496ms] Arirang Radio (720p)
 https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Famdlive-ch01.ctnd.com.edgesuite.net%2Farirang_3ch%2Fsmil%3Aarirang_3ch.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="BTNTV.kr@SD" tvg-logo="https://i.imgur.com/sOoS7RQ.png" group-title="Religious",[1075ms] BTN TV (South Korea) (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fbtn.nowcdn.co.kr%2Fbtn%2Fbtnlive2m%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="NBS.kr@SD" tvg-logo="https://i.imgur.com/pOSroOE.png" group-title="Education",[1554ms] NBS (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmedia.joycorp.co.kr%3A4443%2Flive%2Fngrp%3Alive_all%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="ABN.kr@SD" tvg-logo="https://www.abn.co.kr/resources/images/logo.png" group-title="General",[1673ms] ABN (720p)
+#EXTINF:-1 tvg-id="KCTV.kr@SD" tvg-logo="https://i.imgur.com/IHkZpaI.png" group-title="General",[511ms] KCTV (720p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F119.77.96.184%3A1935%2Fchn05%2Fchn05%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="FGTV.kr@SD" tvg-logo="https://i.ibb.co/crxz0fd/yfgc-hearder-logo.png" group-title="Religious",[595ms] FGTV (South Korea) (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Ffgtvlive.fgtv.com%2Fsmil%3Afgtv.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="HLDRDTV.kr@SD" tvg-logo="https://i.imgur.com/zVunmpQ.png" group-title="General",[606ms] HLDR-DTV (540p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F1.222.207.80%3A1935%2Flive%2Fcjbtv%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="GugakTV.kr@SD" tvg-logo="https://i.imgur.com/Ey7Htm8.png" group-title="Music",[684ms] Gugak TV (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmgugaklive.nowcdn.co.kr%2Fgugakvideo%2Fgugakvideo.stream%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="General;News",[771ms] Arirang TV (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Famdlive-ch01.ctnd.com.edgesuite.net%2Farirang_1ch%2Fsmil%3Aarirang_1ch.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="HLAJDTV.kr@SD" tvg-logo="https://i.imgur.com/JM4rxGU.png" group-title="General",[776ms] HLAJ-DTV (352p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fwowza.jejumbc.com%2Flive%2Ftv_jejumbc%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="RUTCTV.kr@SD" tvg-logo="https://i.ibb.co/yPDhKBp/rutc-logo.jpg" group-title="Religious",[778ms] RUTC TV (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fd26sxnc75smwvh.cloudfront.net%2Flivehttporigin%2Frutclive_720p2.stream%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="LotteOneTV.kr@SD" tvg-logo="https://i.imgur.com/bXe7tYE.png" group-title="Shop",[821ms] Lotte OneTV (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fonetvhlslive.lotteimall.com%2Flotteonetvlive%2Flotteonetvlive.mp4.m3u8
+#EXTINF:-1 tvg-id="HLANDTV.kr@SD" tvg-logo="https://i.imgur.com/lthyx2P.png" group-title="General",[835ms] HLAN-DTV (480p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstream.chmbc.co.kr%2FTV%2FmyStream%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="LotteHomeShopping.kr@SD" tvg-logo="https://i.imgur.com/dJeNehc.png" group-title="Shop",[982ms] Lotte Home Shopping (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fpchlslivesw.lotteimall.com%2Flive%2Flivestream%2Flotteimalllive_mp4.m3u8
+#EXTINF:-1 tvg-id="ABN.kr@SD" tvg-logo="https://www.abn.co.kr/resources/images/logo.png" group-title="General",[1053ms] ABN (720p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fvod2.abn.co.kr%2FIPHONE%2Fabn.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr@HD" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="General;News",[1729ms] Arirang TV HD (1080p)
+#EXTINF:-1 tvg-id="HLATDTV.kr@SD" tvg-logo="https://i.imgur.com/3VSuYsn.png" group-title="General",[1138ms] HLAT-DTV (1080p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5c3639aa99149.streamlock.net%2Flive_TV%2Ftv%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="NBS.kr@SD" tvg-logo="https://i.imgur.com/pOSroOE.png" group-title="Education",[1626ms] NBS (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmedia.joycorp.co.kr%3A4443%2Flive%2Fngrp%3Alive_all%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="CJOnStyle.kr@SD" tvg-logo="https://i.imgur.com/JiSfEBv.png" group-title="Shop",[1750ms] CJ OnStyle (540p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flive-ch1.cjonstyle.net%2Fcjmalllive%2Fstream2%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr@HD" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="General;News",[2045ms] Arirang TV HD (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Ffreem3u.xyz%2Fapi%2Flive%2Fplay.m3u8%3Fvid%3D111
+#EXTINF:-1 tvg-id="BTNTV.kr@SD" tvg-logo="https://i.imgur.com/sOoS7RQ.png" group-title="Religious",[2095ms] BTN TV (South Korea) (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fbtn.nowcdn.co.kr%2Fbtn%2Fbtnlive2m%2Fplaylist.m3u8
