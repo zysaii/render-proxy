@@ -1,87 +1,77 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="TVI.pt@SD" tvg-logo="https://i.imgur.com/H9AZgJq.png" group-title="General",[329ms] TVI (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fthomraider12%2Fcanaistvpt%2Fmain%2Fm3u8s%2Ftvi.m3u8
-#EXTINF:-1 tvg-id="TVIReality.pt@SD" tvg-logo="https://i.imgur.com/C9rxqA5.png" group-title="Entertainment",[335ms] TVI Reality (720p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fthomraider12%2Fcanaistvpt%2Fmain%2Fm3u8s%2Ftvireality.m3u8
-#EXTINF:-1 tvg-id="TVIFiccao.pt@SD" tvg-logo="https://cdn.iol.pt/img/logostvi/branco/tvificcao.png" group-title="Series",[348ms] TVI Ficcao (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fthomraider12%2Fcanaistvpt%2Fmain%2Fm3u8s%2Ftvificcao.m3u8
-#EXTINF:-1 tvg-id="VPlusTVI.pt@SD" tvg-logo="https://i.imgur.com/HHHCHCT.png" group-title="General",[391ms] V+ TVI (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fthomraider12%2Fcanaistvpt%2Fmain%2Fm3u8s%2Fvmaistvi.m3u8
-#EXTINF:-1 tvg-id="AXNMovies.pt@SD" tvg-logo="https://i.imgur.com/tJQckal.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Movies",[553ms] AXN Movies (720p)
+#EXTINF:-1 tvg-id="AXNMovies.pt@SD" tvg-logo="https://i.imgur.com/tJQckal.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Movies",[476ms] AXN Movies (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F50.7.120.34%3A8080%2FAXN_BLACK%2Findex.m3u8
-#EXTINF:-1 tvg-id="Trailers.es@UK" tvg-logo="https://i.imgur.com/RwZ1hCN.png" group-title="News",[663ms] Trailers UK (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Famg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv%2Fplaylist%2Famg01821-lovetvchannels-lovemagazineuk-samsungse%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="WayTV.pt@SD" tvg-logo="https://i.ibb.co/gdpvKpS/cropped-Asset-1.png" group-title="Religious",[684ms] Way TV (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fwayonecloud.b-cdn.net%2Fwaytv%2Fwaytv1%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="ONFM.pt@SD" tvg-logo="https://onfmwordpressfiles.ams3.digitaloceanspaces.com/wp-content/uploads/2023/03/17130121/logo-on-fm.png" group-title="Music",[749ms] ON FM (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ce9406b73c33.streamlock.net%2FONFM%2Flivestream%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="CNNPortugal.pt@SD" tvg-logo="https://i.imgur.com/bc6tYVZ.png" group-title="News",[858ms] CNN Portugal (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fgithub.com%2Fthomraider12%2Fcanaistvpt%2Fraw%2Fmain%2Fm3u8s%2Fcnnpt.m3u8
-#EXTINF:-1 tvg-id="RadioSines.pt@SD" tvg-logo="https://i.imgur.com/Oe6F1nL.png" group-title="General",[941ms] Radio Sines (720p) [Geo-blocked]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fload-balancer.azotosolutions.com%2Fcdnedge19%2Fsmil%3Alive19.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="KuriakosMusic.pt@SD" tvg-logo="https://i.imgur.com/Zl40NYi.jpg" group-title="Music",[1005ms] Kuriakos Music (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F195.23.211.179%3A1935%2Fkmusic%2Fsmil%3Akmusic.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="RTPMemoria.pt@SD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpmemoria_2026.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0" group-title="General",[1057ms] RTP Memoria (504p) [Not 24/7]
+#EXTINF:-1 tvg-id="RTPMemoria.pt@SD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpmemoria_2026.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0" group-title="General",[505ms] RTP Memoria (504p) [Not 24/7]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstreaming-live.rtp.pt%2Fliverepeater%2Fsmil%3Artpmem.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="RTPNoticias.pt@HD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpnoticias_2026.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0" group-title="News",[1058ms] RTP Noticias (720p) [Not 24/7]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstreaming-live.rtp.pt%2FlivetvhlsDVR%2FrtpnHDdvr.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="RTPNoticias.pt@SD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpnoticias_2026.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0" group-title="News",[1063ms] RTP Noticias SD (504p) [Not 24/7]
+#EXTINF:-1 tvg-id="RTPNoticias.pt@SD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpnoticias_2026.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0" group-title="News",[600ms] RTP Noticias SD (504p) [Not 24/7]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstreaming-live.rtp.pt%2FlivetvhlsDVR%2Frtpndvr.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="EuronewsPortuguese.fr@SD" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="News",[1064ms] Euronews Portuguese (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-619e6614c9d9650007a2b171.m3u8
-#EXTINF:-1 tvg-id="AngelTV.in@Portuguese" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="Religious",[1065ms] Angel TV Portuguese (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fjanya-digimix.akamaized.net%2Fvglive-sk-382409%2Fportuese%2Fngrp%3Aangelportuguese_all%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="RTPAcores.pt@SD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpacores_2026.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0" group-title="General",[1134ms] RTP Acores SD (504p) [Not 24/7]
+#EXTINF:-1 tvg-id="ONFM.pt@SD" tvg-logo="https://onfmwordpressfiles.ams3.digitaloceanspaces.com/wp-content/uploads/2023/03/17130121/logo-on-fm.png" group-title="Music",[647ms] ON FM (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F5ce9406b73c33.streamlock.net%2FONFM%2Flivestream%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="KuriakosMusic.pt@SD" tvg-logo="https://i.imgur.com/Zl40NYi.jpg" group-title="Music",[660ms] Kuriakos Music (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F195.23.211.179%3A1935%2Fkmusic%2Fsmil%3Akmusic.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="WayTV.pt@SD" tvg-logo="https://i.ibb.co/gdpvKpS/cropped-Asset-1.png" group-title="Religious",[719ms] Way TV (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fwayonecloud.b-cdn.net%2Fwaytv%2Fwaytv1%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="RTPNoticias.pt@HD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpnoticias_2026.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0" group-title="News",[729ms] RTP Noticias (720p) [Not 24/7]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstreaming-live.rtp.pt%2FlivetvhlsDVR%2FrtpnHDdvr.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="RTPAcores.pt@SD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpacores_2026.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0" group-title="General",[797ms] RTP Acores SD (504p) [Not 24/7]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstreaming-live.rtp.pt%2Fliverepeater%2Fsmil%3Artpacores.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="RTPMadeira.pt@SD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpmadeira_2026.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0" group-title="General",[1147ms] RTP Madeira SD (504p) [Not 24/7]
+#EXTINF:-1 tvg-id="Trailers.es@UK" tvg-logo="https://i.imgur.com/RwZ1hCN.png" group-title="News",[807ms] Trailers UK (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Famg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv%2Fplaylist%2Famg01821-lovetvchannels-lovemagazineuk-samsungse%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="RTPMadeira.pt@SD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpmadeira_2026.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0" group-title="General",[817ms] RTP Madeira SD (504p) [Not 24/7]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstreaming-live.rtp.pt%2Fliverepeater%2Fsmil%3Artpmadeira.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="RTPAcores.pt@HD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpacores_2026.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0" group-title="General",[1167ms] RTP Acores (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="RFPtv.pt@SD" tvg-logo="https://i.imgur.com/I60nQuR.png" group-title="Music",[1041ms] RFPtv (360p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fvideo03.logicahost.com.br%2Frfptv%2Frfptv%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="RadioSines.pt@SD" tvg-logo="https://i.imgur.com/Oe6F1nL.png" group-title="General",[1095ms] Radio Sines (720p) [Geo-blocked]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fload-balancer.azotosolutions.com%2Fcdnedge19%2Fsmil%3Alive19.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="EuronewsPortuguese.fr@SD" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="News",[1098ms] Euronews Portuguese (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-619e6614c9d9650007a2b171.m3u8
+#EXTINF:-1 tvg-id="RTPAcores.pt@HD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpacores_2026.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0" group-title="General",[1203ms] RTP Acores (720p) [Not 24/7]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstreaming-live.rtp.pt%2Fliverepeater%2Fsmil%3ArtpacoresHD.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TVMaanaim.br@SD" tvg-logo="https://i.imgur.com/PZhdHvf.png" group-title="Religious",[1177ms] TV Maanaim (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="TVMaanaim.br@SD" tvg-logo="https://i.imgur.com/PZhdHvf.png" group-title="Religious",[1206ms] TV Maanaim (720p) [Not 24/7]
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fcpbr.appflux.com.br%3A2000%2Fhls%2Fmaranatalive1%2Fmaranatalive1.m3u8
-#EXTINF:-1 tvg-id="ADBTV.pt@SD" tvg-logo="https://i.ibb.co/HGfTJwt/ADBTV.jpg" group-title="Religious",[1188ms] ADB TV (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flive-tv.waytv.pt%2Fadbtv%2Fadbtv%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="RFPtv.pt@SD" tvg-logo="https://i.imgur.com/I60nQuR.png" group-title="Music",[1226ms] RFPtv (360p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fvideo03.logicahost.com.br%2Frfptv%2Frfptv%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TVMana1.pt@SD" tvg-logo="https://i.imgur.com/6jNqpTP.png" group-title="Religious",[1375ms] TV Mana 1 (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw1.manasat.com%2Ftvmana-1%2Fsmil%3Atvmana-1.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TVManaEnglish.pt@SD" tvg-logo="https://i.imgur.com/I66IkCw.png" group-title="Religious",[1385ms] TV Mana English (1080p)
+#EXTINF:-1 tvg-id="TVManaEnglish.pt@SD" tvg-logo="https://i.imgur.com/I66IkCw.png" group-title="Religious",[1208ms] TV Mana English (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw1.manasat.com%2Ftvmana-english%2Fsmil%3Atvmana-english.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="RTP1.pt@HD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtp1_2026.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0" group-title="General",[1396ms] RTP 1 (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="ADBTV.pt@SD" tvg-logo="https://i.ibb.co/HGfTJwt/ADBTV.jpg" group-title="Religious",[1241ms] ADB TV (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flive-tv.waytv.pt%2Fadbtv%2Fadbtv%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="TVManaRusskiy.pt@SD" tvg-logo="https://i.imgur.com/fACHqmY.png" group-title="Religious",[1277ms] TV Mana Russkiy (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw1.manasat.com%2Ftvmana-leste%2Fsmil%3Atvmana-leste.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="AngelTV.in@Portuguese" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="Religious",[1287ms] Angel TV Portuguese (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fjanya-digimix.akamaized.net%2Fvglive-sk-382409%2Fportuese%2Fngrp%3Aangelportuguese_all%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="TVManaEspanhol.pt@SD" tvg-logo="https://i.imgur.com/sUlrSwP.png" group-title="Religious",[1325ms] TV Mana Espanhol (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw1.manasat.com%2Ftvmana-espanol%2Fsmil%3Atvmana-espanol.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="RTP1.pt@HD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtp1_2026.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0" group-title="General",[1330ms] RTP 1 (720p) [Not 24/7]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstreaming-live.rtp.pt%2Fliverepeater%2Frtp1HD.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TVManaBrasil.pt@SD" tvg-logo="https://i.imgur.com/AFb712e.png" group-title="Religious",[1396ms] TV Mana Brasil (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw1.manasat.com%2Ftvmana-brasil%2Fsmil%3Atvmana-brasil.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TVManaRusskiy.pt@SD" tvg-logo="https://i.imgur.com/fACHqmY.png" group-title="Religious",[1405ms] TV Mana Russkiy (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw1.manasat.com%2Ftvmana-leste%2Fsmil%3Atvmana-leste.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TVManaEspanhol.pt@SD" tvg-logo="https://i.imgur.com/sUlrSwP.png" group-title="Religious",[1477ms] TV Mana Espanhol (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw1.manasat.com%2Ftvmana-espanol%2Fsmil%3Atvmana-espanol.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TVMana2.pt@SD" tvg-logo="https://i.imgur.com/VYNjVov.png" group-title="Religious",[1650ms] TV Mana 2 (1080p)
+#EXTINF:-1 tvg-id="TVMana2.pt@SD" tvg-logo="https://i.imgur.com/VYNjVov.png" group-title="Religious",[1334ms] TV Mana 2 (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw1.manasat.com%2Ftvmana-2%2Fsmil%3Atvmana-2.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="ManaChurchOnline.pt@SD" tvg-logo="https://i.imgur.com/FRDJSim.png" group-title="Religious",[1714ms] Mana Church Online (1080p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw2.manasat.com%2Fchurch-online%2Fsmil%3Achurch-online.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="ManaTserkovOnlayn.pt@SD" tvg-logo="https://i.imgur.com/PruXLqS.png" group-title="Religious",[1729ms] Mana Tserkov' Onlayn (1080p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw2.manasat.com%2Ftserkov-online%2Fsmil%3Atserkov-online.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="ManaIgrejaOnline.pt@SD" tvg-logo="https://i.imgur.com/0IUvfcJ.png" group-title="Religious",[1740ms] Mana Igreja Online (1080p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw1.manasat.com%2Figrejaonline%2Fsmil%3Aigrejaonline.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="ManaCirkevOnline.pt@SD" tvg-logo="https://i.imgur.com/tYhXeRq.png" group-title="Religious",[1745ms] Mana Cirkev Online (1080p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw2.manasat.com%2Fcirkev-online%2Fsmil%3Acirkev-online.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="ManaEgliseOnline.pt@SD" tvg-logo="https://i.imgur.com/xQYly8O.png" group-title="Religious",[1931ms] Mana Eglise Online (1080p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw2.manasat.com%2Feglise-online%2Fsmil%3Aeglise-online.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="ManaIglesiaOnline.pt@SD" tvg-logo="https://i.imgur.com/0IUvfcJ.png" group-title="Religious",[1966ms] Mana Iglesia Online (1080p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw2.manasat.com%2Figlesia-online%2Fsmil%3Aiglesia-online.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="KuriakosKids.pt@SD" tvg-logo="https://i.imgur.com/SRX6EPY.png" group-title="Animation;Kids;Religious",[1977ms] Kuriakos Kids (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw2.manasat.com%2Fkkids%2Fsmil%3Akkids.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="KuriakosCine.pt@SD" tvg-logo="https://i.imgur.com/CZViCwB.jpg" group-title="Movies",[2271ms] Kuriakos Cine (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw2.manasat.com%2Fkcine%2Fsmil%3Akcine.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="KuriakosTV.pt@SD" tvg-logo="https://i.imgur.com/xdAW0D5.png" group-title="Religious",[2348ms] Kuriakos TV (1080p)
+#EXTINF:-1 tvg-id="TVMana1.pt@SD" tvg-logo="https://i.imgur.com/6jNqpTP.png" group-title="Religious",[1425ms] TV Mana 1 (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw1.manasat.com%2Ftvmana-1%2Fsmil%3Atvmana-1.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="TVManaBrasil.pt@SD" tvg-logo="https://i.imgur.com/AFb712e.png" group-title="Religious",[1455ms] TV Mana Brasil (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw1.manasat.com%2Ftvmana-brasil%2Fsmil%3Atvmana-brasil.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="KuriakosTV.pt@SD" tvg-logo="https://i.imgur.com/xdAW0D5.png" group-title="Religious",[1666ms] Kuriakos TV (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw1.manasat.com%2Fktv%2Fsmil%3Aktv.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="ARTV.pt@SD" tvg-logo="https://i.imgur.com/y00t9hr.png" group-title="Legislative",[2398ms] ARTV (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="ManaIgrejaOnline.pt@SD" tvg-logo="https://i.imgur.com/0IUvfcJ.png" group-title="Religious",[1691ms] Mana Igreja Online (1080p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw1.manasat.com%2Figrejaonline%2Fsmil%3Aigrejaonline.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ManaIglesiaOnline.pt@SD" tvg-logo="https://i.imgur.com/0IUvfcJ.png" group-title="Religious",[1811ms] Mana Iglesia Online (1080p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw2.manasat.com%2Figlesia-online%2Fsmil%3Aiglesia-online.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ManaTserkovOnlayn.pt@SD" tvg-logo="https://i.imgur.com/PruXLqS.png" group-title="Religious",[1816ms] Mana Tserkov' Onlayn (1080p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw2.manasat.com%2Ftserkov-online%2Fsmil%3Atserkov-online.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="KuriakosKids.pt@SD" tvg-logo="https://i.imgur.com/SRX6EPY.png" group-title="Animation;Kids;Religious",[1826ms] Kuriakos Kids (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw2.manasat.com%2Fkkids%2Fsmil%3Akkids.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ManaEgliseOnline.pt@SD" tvg-logo="https://i.imgur.com/xQYly8O.png" group-title="Religious",[1870ms] Mana Eglise Online (1080p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw2.manasat.com%2Feglise-online%2Fsmil%3Aeglise-online.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ManaCirkevOnline.pt@SD" tvg-logo="https://i.imgur.com/tYhXeRq.png" group-title="Religious",[1880ms] Mana Cirkev Online (1080p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw2.manasat.com%2Fcirkev-online%2Fsmil%3Acirkev-online.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="KuriakosCine.pt@SD" tvg-logo="https://i.imgur.com/CZViCwB.jpg" group-title="Movies",[1883ms] Kuriakos Cine (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw2.manasat.com%2Fkcine%2Fsmil%3Akcine.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ManaChurchOnline.pt@SD" tvg-logo="https://i.imgur.com/FRDJSim.png" group-title="Religious",[1925ms] Mana Church Online (1080p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fw2.manasat.com%2Fchurch-online%2Fsmil%3Achurch-online.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ARTV.pt@SD" tvg-logo="https://i.imgur.com/y00t9hr.png" group-title="Legislative",[1951ms] ARTV (720p) [Not 24/7]
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fplayout172.livextend.cloud%2Fliveiframe%2F_definst_%2Fliveartvabr%2Fplaylist.m3u8
