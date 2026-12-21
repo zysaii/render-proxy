@@ -1,148 +1,148 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="ComedyChannel.il@SD" tvg-logo="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/fc0d8109a18a4db3b585f154d32bd5b1/version/93/width/288/height/153/" group-title="Undefined",[710ms] Comedy Channel (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fd15ds134q59udk.cloudfront.net%2Fout%2Fv1%2Ffbba879221d045598540ee783b140fe2%2Findex.m3u8
-#EXTINF:-1 tvg-id="PatefonaTV.il@SD" tvg-logo="https://patefona.com/img/icon-512.png" group-title="Classic;Culture",[754ms] Patefona TV (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Ftv.patefona.com%2Ftv%2Flive.m3u8
-#EXTINF:-1 tvg-id="RealityChannel.il@SD" tvg-logo="https://static.g-cdn.app/streams/yes-reality-channel-il-hd.png" group-title="Entertainment",[755ms] Reality Channel
+#EXTINF:-1 tvg-id="Channel9.il@SD" tvg-logo="https://i.imgur.com/pttM3KQ.png" group-title="News",[618ms] Channel 9 (Israel) (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fcontact.gostreaming.tv%2FCon-11%2Findex.m3u8
+#EXTINF:-1 tvg-id="RealityChannel.il@SD" tvg-logo="https://static.g-cdn.app/streams/yes-reality-channel-il-hd.png" group-title="Entertainment",[677ms] Reality Channel
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fd2dffl3588mvfk.cloudfront.net%2Fout%2Fv1%2Fd8e15050ca4148aab0ee387a5e2eb46b%2Findex_1.m3u8
-#EXTINF:-1 tvg-id="VacationChannel.il@SD" tvg-logo="https://static.g-cdn.app/streams/vacation-channel-il-hd.png" group-title="Entertainment",[778ms] Vacation Channel
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fd1yd8hohnldm33.cloudfront.net%2Fout%2Fv1%2F19dee23c2cc24f689bd4e1288661ee0c%2Findex_2.m3u8
-#EXTINF:-1 tvg-id="Channel13.il@SD" tvg-logo="https://i.imgur.com/eFM3bTq.png" group-title="General",[791ms] Channel 13 (Israel) (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fd2xg1g9o5vns8m.cloudfront.net%2Fout%2Fv1%2F0855d703f7d5436fae6a9c7ce8ca5075%2Findex.m3u8
-#EXTINF:-1 tvg-id="KabbalahforthePeopleIsrael.il@SD" tvg-logo="https://i.imgur.com/VxAHOgr.png" group-title="Religious",[820ms] Kabbalah for the People Israel (504p) [Not 24/7]
+#EXTINF:-1 tvg-id="PatefonaTV.il@SD" tvg-logo="https://patefona.com/img/icon-512.png" group-title="Classic;Culture",[726ms] Patefona TV (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Ftv.patefona.com%2Ftv%2Flive.m3u8
+#EXTINF:-1 tvg-id="KabbalahforthePeopleIsrael.il@SD" tvg-logo="https://i.imgur.com/VxAHOgr.png" group-title="Religious",[728ms] Kabbalah for the People Israel (504p) [Not 24/7]
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fedge3.uk.kab.tv%2Flive%2Ftv66-heb-high%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="ShelanuTV.il@SD" tvg-logo="https://i.imgur.com/UVz2Ojq.png" group-title="Religious",[855ms] Shelanu.TV (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F1247634592.rsc.cdn77.org%2F1247634592%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="i24NEWSArabic.il@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png" group-title="News",[858ms] i24NEWS Arabic (1080p)
+#EXTINF:-1 tvg-id="VacationChannel.il@SD" tvg-logo="https://static.g-cdn.app/streams/vacation-channel-il-hd.png" group-title="Entertainment",[785ms] Vacation Channel
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fd1yd8hohnldm33.cloudfront.net%2Fout%2Fv1%2F19dee23c2cc24f689bd4e1288661ee0c%2Findex_2.m3u8
+#EXTINF:-1 tvg-id="HalaTV.il@SD" tvg-logo="https://i.imgur.com/028M4Ew.png" group-title="General",[811ms] Hala TV (1080p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstream.panet.com%2Fedge%2FhalaTV%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="i24NEWSArabic.il@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png" group-title="News",[823ms] i24NEWS Arabic (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fhlspackager.akamaized.net%2Flive%2FDB%2Fi24_ARABIC%2FHLS%2Fi24_ARABIC.m3u8
-#EXTINF:-1 tvg-id="RTGint.ru@SD" tvg-logo="https://i.imgur.com/ZpUNou4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Travel",[958ms] RTG int.
+#EXTINF:-1 tvg-id="ShelanuTV.il@SD" tvg-logo="https://i.imgur.com/UVz2Ojq.png" group-title="Religious",[901ms] Shelanu.TV (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F1247634592.rsc.cdn77.org%2F1247634592%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="RTGint.ru@SD" tvg-logo="https://i.imgur.com/ZpUNou4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Travel",[971ms] RTG int.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F213.91.179.28%3A8000%2Fplay%2Fa0bw
-#EXTINF:-1 tvg-id="HalaTV.il@SD" tvg-logo="https://i.imgur.com/028M4Ew.png" group-title="General",[981ms] Hala TV (1080p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstream.panet.com%2Fedge%2FhalaTV%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="i24NEWSHebrew.il@SD" tvg-logo="https://www.i24news.tv/images/favicon.png" group-title="News",[1085ms] i24NEWS Hebrew (1080p)
+#EXTINF:-1 tvg-id="i24NEWSHebrew.il@SD" tvg-logo="https://www.i24news.tv/images/favicon.png" group-title="News",[991ms] i24NEWS Hebrew (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fi24newshebrew-cdn.encoders.immergo.tv%2Fmaster.m3u8
-#EXTINF:-1 tvg-id="Channel9.il@SD" tvg-logo="https://i.imgur.com/pttM3KQ.png" group-title="News",[1104ms] Channel 9 (Israel) (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fcontact.gostreaming.tv%2FCon-11%2Findex.m3u8
-#EXTINF:-1 tvg-id="i24NEWSFrench.il@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png" group-title="News",[1113ms] i24NEWS French (1080p)
+#EXTINF:-1 tvg-id="ComedyChannel.il@SD" tvg-logo="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/fc0d8109a18a4db3b585f154d32bd5b1/version/93/width/288/height/153/" group-title="Undefined",[1029ms] Comedy Channel (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fd15ds134q59udk.cloudfront.net%2Fout%2Fv1%2Ffbba879221d045598540ee783b140fe2%2Findex.m3u8
+#EXTINF:-1 tvg-id="i24NEWSFrench.il@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png" group-title="News",[1041ms] i24NEWS French (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fi24newsfrench-cdn.encoders.immergo.tv%2Fmaster.m3u8
-#EXTINF:-1 tvg-id="Hidabroot.il@SD" tvg-logo="https://i.imgur.com/CTH4Hu2.png" group-title="Religious",[1164ms] Hidabroot (1080p)
+#EXTINF:-1 tvg-id="Channel13.il@SD" tvg-logo="https://i.imgur.com/eFM3bTq.png" group-title="General",[1061ms] Channel 13 (Israel) (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fd2xg1g9o5vns8m.cloudfront.net%2Fout%2Fv1%2F0855d703f7d5436fae6a9c7ce8ca5075%2Findex.m3u8
+#EXTINF:-1 tvg-id="Hidabroot.il@SD" tvg-logo="https://i.imgur.com/CTH4Hu2.png" group-title="Religious",[1163ms] Hidabroot (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fcdn.cybercdn.live%2FHidabrootIL%2FLive97%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="TheIsraeliNetwork.il@SD" tvg-logo="https://i.imgur.com/wOsArb9.png" group-title="Undefined",[1221ms] The Israeli Network (540p)
+#EXTINF:-1 tvg-id="TheIsraeliNetwork.il@SD" tvg-logo="https://i.imgur.com/wOsArb9.png" group-title="Undefined",[1220ms] The Israeli Network (540p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.eu.cdn-redge.media%2Flivehls%2Foeu%2Fmt%2Flive%2Fthe_israeli_network%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Keshet12.il@SD" tvg-logo="https://i.imgur.com/fY3eakc.png" group-title="General",[1777ms] Keshet 12
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fkeshet_12%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FreeTVMoviesComedy.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_comedy_08ad949d19.webp" group-title="Movies",[1785ms] FreeTV Movies Comedy
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_movies_comedy%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="VivaTelenovelas.il@SD" tvg-logo="https://static.g-cdn.app/streams/viva-il.png" group-title="Series",[1789ms] Viva Telenovelas (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fviva%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Junior.il@SD" tvg-logo="https://i.imgur.com/w8fYTnw.png" group-title="Kids",[1795ms] Junior (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fjunior%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Pele.il@SD" tvg-logo="https://pele.tv/wp-content/uploads/sites/10/2024/04/%D7%9C%D7%95%D7%92%D7%95-%D7%A4%D7%9C%D7%90-%D7%A2%D7%9D-%D7%A8%D7%A7%D7%A2-%D7%A9%D7%A7%D7%95%D7%A3-%D7%95%D7%A7%D7%95%D7%A0%D7%98%D7%95%D7%A8-%D7%9C%D7%91%D7%9F-2-1.png" group-title="Kids",[1796ms] Pele
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fhop_pele%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FreeTVMoviesThriller.il@SD" tvg-logo="https://cms.freetv.tv/uploads/tvthriller_679621a6ed.png" group-title="Movies",[1799ms] FreeTV Movies Thriller
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_movies_thriller%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FreeTVMoviesFamily.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_family_dba8c5d33e.png" group-title="Movies",[1823ms] FreeTV Movies Family
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_movies_family%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="YaldutiSongs.il@SD" tvg-logo="https://i.imgur.com/cAo4Npm.png" group-title="Kids",[1830ms] Yalduti Songs
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fyalduti_songs%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Yalduti.il@SD" tvg-logo="https://i.imgur.com/gzEiHXT.png" group-title="Kids",[1833ms] Yalduti
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fyalduti%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="KnessetChannel.il@SD" tvg-logo="https://i.imgur.com/QXB1jv8.png" group-title="Legislative",[1834ms] Knesset Channel
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fkneset%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="VivaIstanbul.il@SD" tvg-logo="https://cdn.epg.one/img2/88006.png" group-title="General",[1835ms] Viva Istanbul (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fviva_plus%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Now14.il@SD" tvg-logo="https://i.imgur.com/Iq2Kb69.png" group-title="General",[1846ms] Now 14 (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Fch14%2Flive%2Fch14%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FreeTVMoviesRomantic.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movie_romance_ad8b023d3f.webp" group-title="Movies",[1852ms] FreeTV Movies Romantic
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_movies_romance%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Vamos.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/111d3098412cb6a5441bd9357cd16802.png" group-title="Entertainment",[1855ms] Vamos
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fvamos%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="KaraokeChannel.il@SD" tvg-logo="https://www.karaoketv.co.il/images/logo.png" group-title="Music",[1861ms] Karaoke Channel
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fkaraoke%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Logi.il@SD" tvg-logo="https://www.kidstv.co.il/wp-content/uploads/2024/07/logi-logo-1024x1024.png" group-title="Kids",[1875ms] Logi
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Flogi%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="SavriMaranan.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/bc02989685ba135777c0821ef835e4bb.png" group-title="Series",[1887ms] Savri Maranan
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fsavri%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FreeTVMoviesIsraeli.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_israeli_cba89b2f95.webp" group-title="Movies",[1889ms] FreeTV Movies Israeli
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_israeli_movies%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png" group-title="Movies",[1890ms] FreeTV Movies Feel Good
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffeel_good%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FreeTVMovies10Stars.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png" group-title="Movies",[1908ms] FreeTV Movies 10 Stars
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_movies_10%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FreeTVMusic.il@SD" tvg-logo="https://cms.freetv.tv/uploads/freetvmusic_b9f76bbef8.webp" group-title="Undefined",[1912ms] FreeTV Music
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fmusic_channel%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Yoyo.il@SD" tvg-logo="https://www.kidstv.co.il/wp-content/uploads/2024/07/yoyo-logo.png" group-title="Kids",[1913ms] Yoyo
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fyoyo%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="One.il@SD" tvg-logo="https://i.imgur.com/hYrP2P0.png" group-title="General",[1915ms] One (Israel) (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fone_1%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FreeTVSeriesGlobal.il@SD" tvg-logo="https://cms.freetv.tv/uploads/series_global_0b4913dd85.webp" group-title="Series",[1916ms] FreeTV Series Global
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_global%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FreeTVMoviesAction.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_action_a5e6590270.webp" group-title="Movies",[1923ms] FreeTV Movies Action
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_movies_action%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FreeTVMoviesHorror.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_horror_c9da326579.webp" group-title="Movies",[1937ms] FreeTV Movies Horror
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_movies_horror%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="OneEdge.il@SD" tvg-logo="https://images.open-epg.com/x1761.png" group-title="Undefined",[1943ms] One Edge (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fone_edge%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="MusicIL.il@SD" tvg-logo="https://i.imgur.com/tTVOc31.png" group-title="Music",[1947ms] Music IL (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fmusic_il%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FreeTVMoviesDrama.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_drama_a61206165b.webp" group-title="Movies",[1952ms] FreeTV Movies Drama
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_movies_drama%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="OneDoco.il@SD" tvg-logo="https://images.open-epg.com/18748370.png" group-title="Undefined",[2000ms] One Doco (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fone_doco%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="One2.il@SD" tvg-logo="https://i.imgur.com/JQLhYEs.png" group-title="Sports",[2004ms] One 2 (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fone_2%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="AngelTV.in@Hebrew" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="Religious",[2308ms] Angel TV Hebrew (720p)
+#EXTINF:-1 tvg-id="AngelTV.in@Hebrew" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="Religious",[1301ms] Angel TV Hebrew (720p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fjanya-digimix.akamaized.net%2Fvglive-sk-150533%2Fhebrew%2Fngrp%3Aangelhebrew_all%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="KanEducational.il@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/KanHinuchit.svg/960px-KanHinuchit.svg.png" group-title="Education",[2400ms] Kan Educational
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fkancdn.medonecdn.net%2Flivehls%2Foil%2Fkancdn-live%2Flive%2Fkan_edu%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="ArutzHaYeladim.il@SD" tvg-logo="https://i.imgur.com/n1KusFW.png" group-title="Kids",[2464ms] Arutz HaYeladim (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fkids_channel%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FreeTVFood.il@SD" tvg-logo="https://cms.freetv.tv/uploads/food_ce2f05de9f.webp" group-title="Undefined",[2490ms] FreeTV Food
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fimagin_cooking%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FreeTVDoco.il@SD" tvg-logo="https://cms.freetv.tv/uploads/doco_921225597b.webp" group-title="Undefined",[2499ms] FreeTV Doco
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fimagin_doco%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FreeTVDrama.il@SD" tvg-logo="https://cms.freetv.tv/uploads/drama_dd8e1de178.webp" group-title="Undefined",[2509ms] FreeTV Drama
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fimagin_drama%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="5Live.il@SD" tvg-logo="https://i.imgur.com/0yr3yvd.png" group-title="Sports",[2520ms] 5Live (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fsport_5_live%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Channel16.il@SD" tvg-logo="https://ch16israel.vod.immergo.tv/ch16israel/uploaded/bfbd4781-67a7-437e-8f7e-898a5cbc4ab4.png" group-title="Undefined",[2564ms] Channel 16 (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fchannel16%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FreeTVComedy2.il@SD" tvg-logo="https://cms.freetv.tv/uploads/freetvcomedy_6415d26723.webp" group-title="Entertainment",[2573ms] FreeTV Comedy 2
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fcomedy_2_channel%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FreeTVComedy.il@SD" tvg-logo="https://cms.freetv.tv/uploads/comedy_13a7ab94fb.webp" group-title="Entertainment",[2605ms] FreeTV Comedy
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fimagin_comedy%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="5Max.il@SD" tvg-logo="https://i.postimg.cc/XNmh01pH/5sport-max-il.png" group-title="Sports",[2613ms] 5Max (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fsport_5_max%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Foody.il@SD" tvg-logo="https://images.open-epg.com/18748363.png" group-title="Cooking",[2635ms] Foody (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffoody%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="ArutzHaTeva.il@SD" tvg-logo="https://cms.freetv.tv/uploads/teva1_729511e58c.webp" group-title="Undefined",[2663ms] Arutz HaTeva
+#EXTINF:-1 tvg-id="Keshet12.il@SD" tvg-logo="https://i.imgur.com/fY3eakc.png" group-title="General",[1775ms] Keshet 12
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fkeshet_12%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="OneDoco.il@SD" tvg-logo="https://images.open-epg.com/18748370.png" group-title="Undefined",[1781ms] One Doco (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fone_doco%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="Yoyo.il@SD" tvg-logo="https://www.kidstv.co.il/wp-content/uploads/2024/07/yoyo-logo.png" group-title="Kids",[1788ms] Yoyo
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fyoyo%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesFamily.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_family_dba8c5d33e.png" group-title="Movies",[1789ms] FreeTV Movies Family
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_movies_family%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesComedy.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_comedy_08ad949d19.webp" group-title="Movies",[1791ms] FreeTV Movies Comedy
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_movies_comedy%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png" group-title="Movies",[1791ms] FreeTV Movies Feel Good
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffeel_good%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="Pele.il@SD" tvg-logo="https://pele.tv/wp-content/uploads/sites/10/2024/04/%D7%9C%D7%95%D7%92%D7%95-%D7%A4%D7%9C%D7%90-%D7%A2%D7%9D-%D7%A8%D7%A7%D7%A2-%D7%A9%D7%A7%D7%95%D7%A3-%D7%95%D7%A7%D7%95%D7%A0%D7%98%D7%95%D7%A8-%D7%9C%D7%91%D7%9F-2-1.png" group-title="Kids",[1804ms] Pele
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fhop_pele%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="VivaIstanbul.il@SD" tvg-logo="https://cdn.epg.one/img2/88006.png" group-title="General",[1805ms] Viva Istanbul (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fviva_plus%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="VivaTelenovelas.il@SD" tvg-logo="https://static.g-cdn.app/streams/viva-il.png" group-title="Series",[1818ms] Viva Telenovelas (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fviva%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesThriller.il@SD" tvg-logo="https://cms.freetv.tv/uploads/tvthriller_679621a6ed.png" group-title="Movies",[1820ms] FreeTV Movies Thriller
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_movies_thriller%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="Logi.il@SD" tvg-logo="https://www.kidstv.co.il/wp-content/uploads/2024/07/logi-logo-1024x1024.png" group-title="Kids",[1822ms] Logi
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Flogi%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="MusicIL.il@SD" tvg-logo="https://i.imgur.com/tTVOc31.png" group-title="Music",[1832ms] Music IL (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fmusic_il%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="KaraokeChannel.il@SD" tvg-logo="https://www.karaoketv.co.il/images/logo.png" group-title="Music",[1834ms] Karaoke Channel
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fkaraoke%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesAction.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_action_a5e6590270.webp" group-title="Movies",[1836ms] FreeTV Movies Action
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_movies_action%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="OneEdge.il@SD" tvg-logo="https://images.open-epg.com/x1761.png" group-title="Undefined",[1839ms] One Edge (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fone_edge%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="FreeTVSeriesGlobal.il@SD" tvg-logo="https://cms.freetv.tv/uploads/series_global_0b4913dd85.webp" group-title="Series",[1839ms] FreeTV Series Global
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_global%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesIsraeli.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_israeli_cba89b2f95.webp" group-title="Movies",[1842ms] FreeTV Movies Israeli
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_israeli_movies%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="YaldutiSongs.il@SD" tvg-logo="https://i.imgur.com/cAo4Npm.png" group-title="Kids",[1849ms] Yalduti Songs
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fyalduti_songs%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="Vamos.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/111d3098412cb6a5441bd9357cd16802.png" group-title="Entertainment",[1850ms] Vamos
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fvamos%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="Now14.il@SD" tvg-logo="https://i.imgur.com/Iq2Kb69.png" group-title="General",[1862ms] Now 14 (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Fch14%2Flive%2Fch14%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="SavriMaranan.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/bc02989685ba135777c0821ef835e4bb.png" group-title="Series",[1864ms] Savri Maranan
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fsavri%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="KnessetChannel.il@SD" tvg-logo="https://i.imgur.com/QXB1jv8.png" group-title="Legislative",[1866ms] Knesset Channel
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fkneset%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="Yalduti.il@SD" tvg-logo="https://i.imgur.com/gzEiHXT.png" group-title="Kids",[1872ms] Yalduti
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fyalduti%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="One.il@SD" tvg-logo="https://i.imgur.com/hYrP2P0.png" group-title="General",[1887ms] One (Israel) (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fone_1%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMusic.il@SD" tvg-logo="https://cms.freetv.tv/uploads/freetvmusic_b9f76bbef8.webp" group-title="Undefined",[1891ms] FreeTV Music
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fmusic_channel%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="One2.il@SD" tvg-logo="https://i.imgur.com/JQLhYEs.png" group-title="Sports",[1892ms] One 2 (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fone_2%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMovies10Stars.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png" group-title="Movies",[1896ms] FreeTV Movies 10 Stars
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_movies_10%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesHorror.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_horror_c9da326579.webp" group-title="Movies",[1919ms] FreeTV Movies Horror
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_movies_horror%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ArutzHaTeva.il@SD" tvg-logo="https://cms.freetv.tv/uploads/teva1_729511e58c.webp" group-title="Undefined",[1923ms] Arutz HaTeva
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fteva_channel%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="ArutzHaKochavim.il@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/he/5/59/%D7%A2%D7%A8%D7%95%D7%A5_%D7%94%D7%9B%D7%95%D7%9B%D7%91%D7%99%D7%9D_%D7%9C%D7%95%D7%92%D7%95_2024.png" group-title="Kids",[2670ms] Arutz HaKochavim
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fstarz%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="5Sport4K.il@SD" tvg-logo="https://i.imgur.com/Msfhpqd.png" group-title="Sports",[2727ms] 5Sport 4K (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fsport_5_4k_avc%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FreeTVLifestyle.il@SD" tvg-logo="https://cms.freetv.tv/uploads/lifestyle_139fcc1577.webp" group-title="Lifestyle",[2849ms] FreeTV Lifestyle
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fimagin_lifestyle%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Channel24.il@SD" tvg-logo="https://i.imgur.com/WLs67QI.png" group-title="General",[2852ms] Channel 24 (Israel)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fmusic24%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="5Gold.il@SD" tvg-logo="https://i.imgur.com/zFLRfXh.png" group-title="Sports",[2880ms] 5Gold (1080p)
+#EXTINF:-1 tvg-id="FreeTVMoviesRomantic.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movie_romance_ad8b023d3f.webp" group-title="Movies",[1926ms] FreeTV Movies Romantic
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_movies_romance%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="Junior.il@SD" tvg-logo="https://i.imgur.com/w8fYTnw.png" group-title="Kids",[1930ms] Junior (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fjunior%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesDrama.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_drama_a61206165b.webp" group-title="Movies",[1968ms] FreeTV Movies Drama
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffree_movies_drama%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="5Gold.il@SD" tvg-logo="https://i.imgur.com/zFLRfXh.png" group-title="Sports",[2162ms] 5Gold (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fsport_5_gold%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="5Sport.il@SD" tvg-logo="https://i.imgur.com/dRVsB89.png" group-title="Sports",[2888ms] 5Sport
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fsport_5%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="DailyDramaChannel.il@SD" tvg-logo="https://i.imgur.com/KwiMqHN.png" group-title="Entertainment",[2892ms] Daily Drama Channel
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fdaily_drama%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="EconomyChannel.il@SD" tvg-logo="https://tv10.co.il/wp-content/uploads/2024/01/logotv10-1.png" group-title="Undefined",[2898ms] Economy Channel (1080p)
+#EXTINF:-1 tvg-id="FreeTVDrama.il@SD" tvg-logo="https://cms.freetv.tv/uploads/drama_dd8e1de178.webp" group-title="Undefined",[2173ms] FreeTV Drama
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fimagin_drama%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="EconomyChannel.il@SD" tvg-logo="https://tv10.co.il/wp-content/uploads/2024/01/logotv10-1.png" group-title="Undefined",[2194ms] Economy Channel (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Fcalcala-live%2Flive%2Fchannel10%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FOMO.il@SD" tvg-logo="https://www.kidstv.co.il/wp-content/uploads/2024/07/fomo-logo-1024x576.png" group-title="Kids",[2902ms] FOMO
+#EXTINF:-1 tvg-id="Channel24.il@SD" tvg-logo="https://i.imgur.com/WLs67QI.png" group-title="General",[2213ms] Channel 24 (Israel)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fmusic24%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="FreeTVComedy.il@SD" tvg-logo="https://cms.freetv.tv/uploads/comedy_13a7ab94fb.webp" group-title="Entertainment",[2214ms] FreeTV Comedy
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fimagin_comedy%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ArutzHaKochavim.il@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/he/5/59/%D7%A2%D7%A8%D7%95%D7%A5_%D7%94%D7%9B%D7%95%D7%9B%D7%91%D7%99%D7%9D_%D7%9C%D7%95%D7%92%D7%95_2024.png" group-title="Kids",[2215ms] Arutz HaKochavim
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fstarz%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="FreeTVLifestyle.il@SD" tvg-logo="https://cms.freetv.tv/uploads/lifestyle_139fcc1577.webp" group-title="Lifestyle",[2233ms] FreeTV Lifestyle
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fimagin_lifestyle%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="DailyDramaChannel.il@SD" tvg-logo="https://i.imgur.com/KwiMqHN.png" group-title="Entertainment",[2242ms] Daily Drama Channel
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fdaily_drama%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="Foody.il@SD" tvg-logo="https://images.open-epg.com/18748363.png" group-title="Cooking",[2252ms] Foody (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffoody%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="5Sport4K.il@SD" tvg-logo="https://i.imgur.com/Msfhpqd.png" group-title="Sports",[2256ms] 5Sport 4K (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fsport_5_4k_avc%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="FOMO.il@SD" tvg-logo="https://www.kidstv.co.il/wp-content/uploads/2024/07/fomo-logo-1024x576.png" group-title="Kids",[2293ms] FOMO
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ffomo%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="EretzNehederet.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/ce3919cce3112574510488fb00ec4a7a.png" group-title="Entertainment",[2922ms] Eretz Nehederet
+#EXTINF:-1 tvg-id="EretzNehederet.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/ce3919cce3112574510488fb00ec4a7a.png" group-title="Entertainment",[2295ms] Eretz Nehederet
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Ferez_nehederet%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="5Stars.il@SD" tvg-logo="https://i.imgur.com/IQtAKIa.png" group-title="Sports",[2924ms] 5Stars (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fsport_5_starz%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="5Plus.il@SD" tvg-logo="https://i.imgur.com/L3RA9Lv.png" group-title="Sports",[2927ms] 5Plus (1080p)
+#EXTINF:-1 tvg-id="5Plus.il@SD" tvg-logo="https://i.imgur.com/L3RA9Lv.png" group-title="Sports",[2298ms] 5Plus (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fsport_5_plus%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="Beautyz.il@SD" tvg-logo="https://cbilling-tv.app/logos/d1ac0595dc05.webp" group-title="Lifestyle",[2931ms] Beautyz
+#EXTINF:-1 tvg-id="5Stars.il@SD" tvg-logo="https://i.imgur.com/IQtAKIa.png" group-title="Sports",[2301ms] 5Stars (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fsport_5_starz%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="Beautyz.il@SD" tvg-logo="https://cbilling-tv.app/logos/d1ac0595dc05.webp" group-title="Lifestyle",[2323ms] Beautyz
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fbeautyz%2Flive.livx%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="APlusKids.il@SD" tvg-logo="https://imgur.com/ZUVvwC0.png" group-title="Kids",[2939ms] A+ Kids
+#EXTINF:-1 tvg-id="5Live.il@SD" tvg-logo="https://i.imgur.com/0yr3yvd.png" group-title="Sports",[2351ms] 5Live (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fsport_5_live%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="FreeTVComedy2.il@SD" tvg-logo="https://cms.freetv.tv/uploads/freetvcomedy_6415d26723.webp" group-title="Entertainment",[2394ms] FreeTV Comedy 2
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fcomedy_2_channel%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ArutzHaYeladim.il@SD" tvg-logo="https://i.imgur.com/n1KusFW.png" group-title="Kids",[2395ms] Arutz HaYeladim (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fkids_channel%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="FreeTVFood.il@SD" tvg-logo="https://cms.freetv.tv/uploads/food_ce2f05de9f.webp" group-title="Undefined",[2396ms] FreeTV Food
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fimagin_cooking%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="Channel16.il@SD" tvg-logo="https://ch16israel.vod.immergo.tv/ch16israel/uploaded/bfbd4781-67a7-437e-8f7e-898a5cbc4ab4.png" group-title="Undefined",[2413ms] Channel 16 (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fchannel16%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="FreeTVDoco.il@SD" tvg-logo="https://cms.freetv.tv/uploads/doco_921225597b.webp" group-title="Undefined",[2445ms] FreeTV Doco
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fimagin_doco%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="5Sport.il@SD" tvg-logo="https://i.imgur.com/dRVsB89.png" group-title="Sports",[2482ms] 5Sport
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fsport_5%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="APlusKids.il@SD" tvg-logo="https://imgur.com/ZUVvwC0.png" group-title="Kids",[2485ms] A+ Kids
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fr.il.cdn-redge.media%2Flivehls%2Foil%2Ffreetv%2Flive%2Fa_plus%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="KanEducational.il@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/KanHinuchit.svg/960px-KanHinuchit.svg.png" group-title="Education",[2513ms] Kan Educational
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fkancdn.medonecdn.net%2Flivehls%2Foil%2Fkancdn-live%2Flive%2Fkan_edu%2Flive.livx%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="Kan11.il@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/960px-Kan11Logo.svg.png" group-title="General",[2585ms] Kan 11 (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fkancdn.medonecdn.net%2Flivehls%2Foil%2Fkancdn-live%2Flive%2Fkan11%2Flive.livx%2Fplaylist.m3u8
