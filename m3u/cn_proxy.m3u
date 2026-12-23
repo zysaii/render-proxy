@@ -1,126 +1,132 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="ChaozhouPublicChannel.cn@SD" tvg-logo="https://i.imgur.com/8YIrgB7.png" group-title="General",[28ms] Chaozhou Public Channel
+#EXTINF:-1 tvg-id="ChaozhouPublicChannel.cn@SD" tvg-logo="https://i.imgur.com/8YIrgB7.png" group-title="General",[25ms] Chaozhou Public Channel
 https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F113.64.146.48%3A1688%2Fhls%2F4%2Findex.m3u8
-#EXTINF:-1 tvg-id="AndoTV.cn@SD" tvg-logo="https://i.imgur.com/EpTsFVu.png" group-title="Religious",[37ms] Ando TV (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fplay.kankanlive.com%2Flive%2F1711956137852982.m3u8
-#EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/dgtv1.jpg" group-title="News",[42ms] Dongguan Comprehensive News Channel
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fstream.sun0769.com%2Fdgrtv1%2Fmp4tv1_1500.flv
-#EXTINF:-1 tvg-id="CCTVPlus1.cn@SD" tvg-logo="https://i.imgur.com/U8d4Is6.png" group-title="News",[44ms] CCTV+ 1 (600p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fcd-live-stream.news.cctvplus.com%2Flive%2Fsmil%3ACHANNEL1.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="FujianChildrensChannel.cn@SD" tvg-logo="https://i.imgur.com/0lhiBNa.png" group-title="Kids",[46ms] Fujian Children's Channel
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fip1.xiaomidadi.cn%3A8004%2Fpull%2FgxKimx73f16rgA4w%2Fhls.m3u8
-#EXTINF:-1 tvg-id="FujianStraitsTV.cn@SD" tvg-logo="https://i.imgur.com/oNM7aiL.png" group-title="Undefined",[47ms] Fujian Straits TV
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fip1.xiaomidadi.cn%3A8004%2Fpull%2FJz1noGIw0vdIts18%2Fhls.m3u8
-#EXTINF:-1 tvg-id="AnshunComprehensiveNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/anshun.jpg" group-title="News",[57ms] Anshun Comprehensive News Channel
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fhplayer1.juyun.tv%2Fcamera%2F154379194.m3u8
-#EXTINF:-1 tvg-id="CCTVPlus2.cn@SD" tvg-logo="https://i.imgur.com/qSg862A.png" group-title="News",[69ms] CCTV+ 2 (600p) [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fcd-live-stream.news.cctvplus.com%2Flive%2Fsmil%3ACHANNEL2.smil%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="KangbaTV.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/kangbatv.jpg" group-title="General",[70ms] Kangba TV
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F110.185.237.164%3A8888%2Fhls%2F30%2Findex.m3u8
-#EXTINF:-1 tvg-id="XiamenStarTVChina.cn@SD" tvg-logo="https://i.imgur.com/vDwOXvz.png" group-title="Undefined",[70ms] Xiamen Star TV China
+#EXTINF:-1 tvg-id="XiamenStarTVChina.cn@SD" tvg-logo="https://i.imgur.com/vDwOXvz.png" group-title="Undefined",[43ms] Xiamen Star TV China
 https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fip1.xiaomidadi.cn%3A8004%2Fpull%2F7PXtTuHrH6KsOblC%2Fhls.m3u8
-#EXTINF:-1 tvg-id="ZhejiangInternationalChannel.cn@SD" tvg-logo="https://i.imgur.com/XOL1Hph.png" group-title="Undefined",[77ms] Zhejiang International Channel
+#EXTINF:-1 tvg-id="AndoTV.cn@SD" tvg-logo="https://i.imgur.com/EpTsFVu.png" group-title="Religious",[49ms] Ando TV (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fplay.kankanlive.com%2Flive%2F1711956137852982.m3u8
+#EXTINF:-1 tvg-id="ZhejiangInternationalChannel.cn@SD" tvg-logo="https://i.imgur.com/XOL1Hph.png" group-title="Undefined",[54ms] Zhejiang International Channel
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fali-m-l.cztv.com%2Fchannels%2Flantian%2Fchannel10%2F1080p.m3u8
-#EXTINF:-1 tvg-id="QTV2.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/qdtv2.jpg" group-title="Lifestyle",[79ms] QTV-2
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fvideo10.qtv.com.cn%2Fdrm%2Fqtv2at%2Fmanifest.m3u8
-#EXTINF:-1 tvg-id="HunanTV.cn@SD" tvg-logo="https://parco-zh.github.io/demo/HNWS.png" group-title="Undefined",[80ms] Hunan TV (2160p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fhlsal-ldvt.qing.mgtv.com%2Fnn_live%2Fnn_x64%2FdWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi%2FHNWSZGST.m3u8
-#EXTINF:-1 tvg-id="QTV5.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/qdtv5.jpg" group-title="General",[99ms] QTV-5
+#EXTINF:-1 tvg-id="FujianStraitsTV.cn@SD" tvg-logo="https://i.imgur.com/oNM7aiL.png" group-title="Undefined",[55ms] Fujian Straits TV
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fip1.xiaomidadi.cn%3A8004%2Fpull%2FJz1noGIw0vdIts18%2Fhls.m3u8
+#EXTINF:-1 tvg-id="QTV5.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/qdtv5.jpg" group-title="General",[60ms] QTV-5
 https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fvideo10.qtv.com.cn%2Fdrm%2Fqtv5at%2Fmanifest.m3u8
-#EXTINF:-1 tvg-id="YichangSanxiaTravelLifeChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg" group-title="Travel",[115ms] Yichang Sanxia Travel & Life Channel
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fliveplay.ycrmt.cn%2Fsxgd%2Flysh.m3u8
-#EXTINF:-1 tvg-id="YichangSanxiaGeneralChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxggpd.jpg" group-title="General",[119ms] Yichang Sanxia General Channel
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fliveplay.ycrmt.cn%2Fsxgd%2Fzhpd.m3u8
-#EXTINF:-1 tvg-id="XizangTVTibetan.cn@SD" tvg-logo="https://i.imgur.com/NtvfnVV.png" group-title="Undefined",[121ms] Xizang TV Tibetan
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flive.vtibet.cn%2Flive%2FZYWS20261016.stream.m3u8
-#EXTINF:-1 tvg-id="TonghuaTV.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/thtv1.jpg" group-title="News",[125ms] Tonghua TV (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Flsfb.avap.jilintv.cn%2Fzqvk7vpj%2Fchannel%2F43ea5771aa44421591f9dfd2b71f1b9b%2Findex.m3u8
-#EXTINF:-1 tvg-id="HunanEconomyChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/hnjs.jpg" group-title="General",[131ms] Hunan Economy Channel
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fp8.vzan.com%2Fslowlive%2F415983998730568937%2Flive.m3u8
-#EXTINF:-1 tvg-id="SipingTV.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/sptv1.jpg" group-title="General",[142ms] Siping TV
+#EXTINF:-1 tvg-id="HunanTV.cn@SD" tvg-logo="https://parco-zh.github.io/demo/HNWS.png" group-title="Undefined",[60ms] Hunan TV (2160p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fhlsal-ldvt.qing.mgtv.com%2Fnn_live%2Fnn_x64%2FdWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi%2FHNWSZGST.m3u8
+#EXTINF:-1 tvg-id="FujianChildrensChannel.cn@SD" tvg-logo="https://i.imgur.com/0lhiBNa.png" group-title="Kids",[66ms] Fujian Children's Channel
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fip1.xiaomidadi.cn%3A8004%2Fpull%2FgxKimx73f16rgA4w%2Fhls.m3u8
+#EXTINF:-1 tvg-id="SipingTV.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/sptv1.jpg" group-title="General",[67ms] Siping TV
 https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fstream2.jlntv.cn%2Fsptv%2Fsd%2Flive.m3u8%3F_upt%3Df27750421743154598
-#EXTINF:-1 tvg-id="BaichengTV.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/baicheng.jpg" group-title="General",[149ms] Baicheng TV [Geo-blocked]
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstream2.jlntv.cn%2Fbaicheng1%2Fsd%2Flive.m3u8
-#EXTINF:-1 tvg-id="JingmenComprehensiveNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jmsxwpd.jpg" group-title="News",[150ms] Jingmen Comprehensive News Channel
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstream.jmtv.com.cn%2Fxwzh%2Fsd%2Flive.m3u8%3F_upt%3D341f4b8e1791883036
-#EXTINF:-1 tvg-id="ChifengComprehensiveNewsChanel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/cfxwzhpd.jpg" group-title="News",[158ms] Chifeng Comprehensive News Chanel
+#EXTINF:-1 tvg-id="KangbaTV.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/kangbatv.jpg" group-title="General",[69ms] Kangba TV
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F110.185.237.164%3A8888%2Fhls%2F30%2Findex.m3u8
+#EXTINF:-1 tvg-id="ChifengComprehensiveNewsChanel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/cfxwzhpd.jpg" group-title="News",[83ms] Chifeng Comprehensive News Chanel
 https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fplay1-qk.nmtv.cn%2Flive%2F1735546697341033.m3u8
-#EXTINF:-1 tvg-id="XizangTVChinese.cn@SD" tvg-logo="https://i.imgur.com/V0v3ST5.png" group-title="Undefined",[160ms] Xizang TV Chinese
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fpili-live-hls-zdzz-tv.zzxwcm.cn%2Fzdzz-tv%2Fnqzh.m3u8
-#EXTINF:-1 tvg-id="XinjiangTV8.cn@SD" tvg-logo="https://i.imgur.com/JJw1Ndc.png" group-title="Undefined",[161ms] Xinjiang TV 8
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F120.70.60.179%3A9901%2Ftsfile%2Flive%2F1002_1.m3u8%3Fauthid%3D0%26key%3Dtxiptv%26playlive%3D1
-#EXTINF:-1 tvg-id="GuizhouTV.cn@SD" tvg-logo="https://i.imgur.com/nkcKCdr.png" group-title="General",[162ms] Guizhou TV (2160p)
+#EXTINF:-1 tvg-id="YichangSanxiaGeneralChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxggpd.jpg" group-title="General",[84ms] Yichang Sanxia General Channel
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fliveplay.ycrmt.cn%2Fsxgd%2Fzhpd.m3u8
+#EXTINF:-1 tvg-id="GuizhouTV.cn@SD" tvg-logo="https://i.imgur.com/nkcKCdr.png" group-title="General",[91ms] Guizhou TV (2160p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fgc6b9g2jvpee.gzstv.com%2Flive%2F20261203zbtest_4K.m3u8
-#EXTINF:-1 tvg-id="ChuxiongNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg" group-title="News",[169ms] Chuxiong News Channel [Not 24/7]
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fhwapi.yntv.net%2Few265l%2F848y54.m3u8
-#EXTINF:-1 tvg-id="XinjiangTV5.cn@SD" tvg-logo="https://i.imgur.com/PARupWK.png" group-title="Undefined",[173ms] Xinjiang TV 5
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F120.70.60.179%3A9901%2Ftsfile%2Flive%2F1002_1.m3u8%3Fkey%3Dtxiptv%26playlive%3D1%26authid%3D0
-#EXTINF:-1 tvg-id="JilinLifestyleChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jlshpd.jpg" group-title="Lifestyle",[174ms] Jilin Lifestyle Channel
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flsfb.avap.jilintv.cn%2Fzqvk7vpj%2Fchannel%2F0a76740c72b74fabae611845aa21e06a%2Findex.m3u8
-#EXTINF:-1 tvg-id="JilinMovieChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jlyspd.jpg" group-title="Movies",[177ms] Jilin Movie Channel
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flsfb.avap.jilintv.cn%2Fzqvk7vpj%2Fchannel%2F906341e6f19b4c4bacdc89941eb85d12%2Findex.m3u8
-#EXTINF:-1 tvg-id="JilinRuralChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jlxcpd.jpg" group-title="Education;Lifestyle;Science",[185ms] Jilin Rural Channel
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flsfb.avap.jilintv.cn%2Fzqvk7vpj%2Fchannel%2F3ffc4824dce54b92be185555923ce382%2Findex.m3u8
-#EXTINF:-1 tvg-id="ChangshaNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/csxwpd.jpg" group-title="News",[195ms] Changsha News Channel
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F35848-live.hlsplay.aodianyun.com%2Fguangdianyun_35848%2Ftv_channel_346.m3u8%3Fauth_key%3D1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2%26extra_key%3DfOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
-#EXTINF:-1 tvg-id="GuangzhouTV.cn@SD" tvg-logo="https://i.imgur.com/ff3KQXp.png" group-title="General",[202ms] Guangzhou TV
+#EXTINF:-1 tvg-id="QTV2.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/qdtv2.jpg" group-title="Lifestyle",[104ms] QTV-2
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fvideo10.qtv.com.cn%2Fdrm%2Fqtv2at%2Fmanifest.m3u8
+#EXTINF:-1 tvg-id="TonghuaTV.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/thtv1.jpg" group-title="News",[105ms] Tonghua TV (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Flsfb.avap.jilintv.cn%2Fzqvk7vpj%2Fchannel%2F43ea5771aa44421591f9dfd2b71f1b9b%2Findex.m3u8
+#EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/dgtv1.jpg" group-title="News",[111ms] Dongguan Comprehensive News Channel
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fstream.sun0769.com%2Fdgrtv1%2Fmp4tv1_1500.flv
+#EXTINF:-1 tvg-id="HunanEconomyChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/hnjs.jpg" group-title="General",[114ms] Hunan Economy Channel
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fp8.vzan.com%2Fslowlive%2F415983998730568937%2Flive.m3u8
+#EXTINF:-1 tvg-id="JingmenComprehensiveNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jmsxwpd.jpg" group-title="News",[120ms] Jingmen Comprehensive News Channel
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstream.jmtv.com.cn%2Fxwzh%2Fsd%2Flive.m3u8%3F_upt%3D341f4b8e1791883036
+#EXTINF:-1 tvg-id="XizangTVTibetan.cn@SD" tvg-logo="https://i.imgur.com/NtvfnVV.png" group-title="Undefined",[133ms] Xizang TV Tibetan
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flive.vtibet.cn%2Flive%2FZYWS20261016.stream.m3u8
+#EXTINF:-1 tvg-id="AnshunComprehensiveNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/anshun.jpg" group-title="News",[135ms] Anshun Comprehensive News Channel
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fhplayer1.juyun.tv%2Fcamera%2F154379194.m3u8
+#EXTINF:-1 tvg-id="GuangzhouTV.cn@SD" tvg-logo="https://i.imgur.com/ff3KQXp.png" group-title="General",[144ms] Guangzhou TV
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Ftencentplaybusiness.gztv.com%2Flive%2Fzonghes.m3u8
-#EXTINF:-1 tvg-id="NeiMonggolTV.cn@SD" tvg-logo="https://i.imgur.com/WeugJBE.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Undefined",[211ms] Nei Monggol TV (960p)
+#EXTINF:-1 tvg-id="JilinRuralChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jlxcpd.jpg" group-title="Education;Lifestyle;Science",[145ms] Jilin Rural Channel
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flsfb.avap.jilintv.cn%2Fzqvk7vpj%2Fchannel%2F3ffc4824dce54b92be185555923ce382%2Findex.m3u8
+#EXTINF:-1 tvg-id="ChuxiongNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg" group-title="News",[147ms] Chuxiong News Channel [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fhwapi.yntv.net%2Few265l%2F848y54.m3u8
+#EXTINF:-1 tvg-id="CCTVPlus1.cn@SD" tvg-logo="https://i.imgur.com/U8d4Is6.png" group-title="News",[154ms] CCTV+ 1 (600p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fcd-live-stream.news.cctvplus.com%2Flive%2Fsmil%3ACHANNEL1.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="YichangSanxiaTravelLifeChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg" group-title="Travel",[159ms] Yichang Sanxia Travel & Life Channel
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fliveplay.ycrmt.cn%2Fsxgd%2Flysh.m3u8
+#EXTINF:-1 tvg-id="JilinMovieChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jlyspd.jpg" group-title="Movies",[161ms] Jilin Movie Channel
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flsfb.avap.jilintv.cn%2Fzqvk7vpj%2Fchannel%2F906341e6f19b4c4bacdc89941eb85d12%2Findex.m3u8
+#EXTINF:-1 tvg-id="HunanPoliticsLawChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/cszfpd.jpg" group-title="Legislative",[161ms] Hunan Politics & Law Channel
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F35848-live.hlsplay.aodianyun.com%2Fguangdianyun_35848%2Ftv_channel_348.m3u8%3Fauth_key%3D1827562234-0-0-3a3362dd1bca568e5559d54214246b2d%26extra_key%3DL5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA
+#EXTINF:-1 tvg-id="JilinCityChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jldspd.jpg" group-title="Lifestyle",[164ms] Jilin City Channel
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flsfb.avap.jilintv.cn%2Fzqvk7vpj%2Fchannel%2F7e8474e6daea44ccaa5aa2300191439e%2Findex.m3u8
+#EXTINF:-1 tvg-id="XizangTVChinese.cn@SD" tvg-logo="https://i.imgur.com/V0v3ST5.png" group-title="Undefined",[168ms] Xizang TV Chinese
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fpili-live-hls-zdzz-tv.zzxwcm.cn%2Fzdzz-tv%2Fnqzh.m3u8
+#EXTINF:-1 tvg-id="XinjiangTV8.cn@SD" tvg-logo="https://i.imgur.com/JJw1Ndc.png" group-title="Undefined",[171ms] Xinjiang TV 8
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F120.70.60.179%3A9901%2Ftsfile%2Flive%2F1002_1.m3u8%3Fauthid%3D0%26key%3Dtxiptv%26playlive%3D1
+#EXTINF:-1 tvg-id="JilinLifestyleChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jlshpd.jpg" group-title="Lifestyle",[175ms] Jilin Lifestyle Channel
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flsfb.avap.jilintv.cn%2Fzqvk7vpj%2Fchannel%2F0a76740c72b74fabae611845aa21e06a%2Findex.m3u8
+#EXTINF:-1 tvg-id="XinjiangTV5.cn@SD" tvg-logo="https://i.imgur.com/PARupWK.png" group-title="Undefined",[177ms] Xinjiang TV 5
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F120.70.60.179%3A9901%2Ftsfile%2Flive%2F1002_1.m3u8%3Fkey%3Dtxiptv%26playlive%3D1%26authid%3D0
+#EXTINF:-1 tvg-id="HarbinMovieChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="Movies",[180ms] Harbin Movie Channel
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Flivenew.bingchengxinwen.cn%2Fyspd_sd%2Fsd%2Flive.m3u8
+#EXTINF:-1 tvg-id="HebiNewsChannel.cn@SD" tvg-logo="https://i.imgur.com/Osw5yRW.png" group-title="News",[194ms] Hebi News Channel (480p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2Fpili-live-hls.hebitv.com%2Fhebi%2Fhebi.m3u8
+#EXTINF:-1 tvg-id="CCTVPlus2.cn@SD" tvg-logo="https://i.imgur.com/qSg862A.png" group-title="News",[199ms] CCTV+ 2 (600p) [Not 24/7]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fcd-live-stream.news.cctvplus.com%2Flive%2Fsmil%3ACHANNEL2.smil%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="ChangshaNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/csxwpd.jpg" group-title="News",[205ms] Changsha News Channel
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F35848-live.hlsplay.aodianyun.com%2Fguangdianyun_35848%2Ftv_channel_346.m3u8%3Fauth_key%3D1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2%26extra_key%3DfOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
+#EXTINF:-1 tvg-id="LanzhouCultureTourismChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/lanzhou.jpg" group-title="Culture",[208ms] Lanzhou Culture & Tourism Channel
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fliveplus.lzr.com.cn%2Fwlpd%2FHD%2Flive.m3u8
+#EXTINF:-1 tvg-id="CCTV9.cn@SD" tvg-logo="https://i.imgur.com/3tivvMm.png" group-title="Documentary",[208ms] CCTV-9 (576i)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fxykt-fix.github.io%2FY77.m3u8
+#EXTINF:-1 tvg-id="NeiMonggolTV.cn@SD" tvg-logo="https://i.imgur.com/WeugJBE.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Undefined",[214ms] Nei Monggol TV (960p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fcdn4.skygo.mn%2Flive%2Fdisk1%2FNeigMGL%2FHLSv3-FTA%2FNeigMGL.m3u8
-#EXTINF:-1 tvg-id="JilinCityChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jldspd.jpg" group-title="Lifestyle",[214ms] Jilin City Channel
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Flsfb.avap.jilintv.cn%2Fzqvk7vpj%2Fchannel%2F7e8474e6daea44ccaa5aa2300191439e%2Findex.m3u8
-#EXTINF:-1 tvg-id="LanzhouCultureTourismChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/lanzhou.jpg" group-title="Culture",[233ms] Lanzhou Culture & Tourism Channel
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fliveplus.lzr.com.cn%2Fwlpd%2FHD%2Flive.m3u8
-#EXTINF:-1 tvg-id="LanzhouComprehensiveNewsChannel.cn@SD" tvg-logo="https://p3-pc.douyinpic.com/img/aweme-avatar/tos-cn-avt-0015_c2a13a952c0111b21f081d672798c8ed~c5_300x300.jpeg?from=2956013662" group-title="News",[249ms] Lanzhou Comprehensive News Channel
+#EXTINF:-1 tvg-id="LanzhouComprehensiveNewsChannel.cn@SD" tvg-logo="https://p3-pc.douyinpic.com/img/aweme-avatar/tos-cn-avt-0015_c2a13a952c0111b21f081d672798c8ed~c5_300x300.jpeg?from=2956013662" group-title="News",[222ms] Lanzhou Comprehensive News Channel
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fliveplus.lzr.com.cn%2Fxwzh%2FHD%2Flive.m3u8
-#EXTINF:-1 tvg-id="HunanPoliticsLawChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/cszfpd.jpg" group-title="Legislative",[295ms] Hunan Politics & Law Channel
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2F35848-live.hlsplay.aodianyun.com%2Fguangdianyun_35848%2Ftv_channel_348.m3u8%3Fauth_key%3D1827562234-0-0-3a3362dd1bca568e5559d54214246b2d%26extra_key%3DL5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA
-#EXTINF:-1 tvg-id="YanbianCineseComprehensiveChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/ybtv2.jpg" group-title="General",[296ms] Yanbian Cinese Comprehensive Channel [Not 24/7]
+#EXTINF:-1 tvg-id="BaichengTV.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/baicheng.jpg" group-title="General",[272ms] Baicheng TV [Geo-blocked]
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fstream2.jlntv.cn%2Fbaicheng1%2Fsd%2Flive.m3u8
+#EXTINF:-1 tvg-id="YanbianCineseComprehensiveChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/ybtv2.jpg" group-title="General",[307ms] Yanbian Cinese Comprehensive Channel [Not 24/7]
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fsrs.iybtv.cn%2Fvideo%2FYBTV11%2Findex.m3u8
-#EXTINF:-1 tvg-id="CETV3.cn@SD" tvg-logo="https://i.imgur.com/nkXzRJ6.png" group-title="Documentary;Education",[338ms] CETV-3
+#EXTINF:-1 tvg-id="CETV3.cn@SD" tvg-logo="https://i.imgur.com/nkXzRJ6.png" group-title="Documentary;Education",[329ms] CETV-3
 https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Fcetv3.m3u8%3Fauth%3Dtestpub
-#EXTINF:-1 tvg-id="CCTV9.cn@SD" tvg-logo="https://i.imgur.com/3tivvMm.png" group-title="Documentary",[413ms] CCTV-9 (576i)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fxykt-fix.github.io%2FY77.m3u8
-#EXTINF:-1 tvg-id="AngelTV.in@Chinese" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="Religious",[566ms] Angel TV Chinese (720p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fjanya-digimix.akamaized.net%2Fvglive-sk-999451%2Fchinese%2Fngrp%3Aangelchinese_all%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="HebeiTV.cn@SD" tvg-logo="https://i.imgur.com/Z5Ppzbi.png" group-title="General",[577ms] Hebei TV (540p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Frestream.pdtvhd.com%2Fmemfs%2F1db8c005-9365-4b32-94a4-3736987b5646.m3u8
-#EXTINF:-1 tvg-id="VoATVChina.cn@SD" tvg-logo="https://i.imgur.com/XCTZkoq.png" group-title="Undefined",[679ms] VoA TV China (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fvoa-ingest.akamaized.net%2Fhls%2Flive%2F2033878%2Ftvmc08%2Fplaylist.m3u8
-#EXTINF:-1 tvg-id="CCTVWeaponTechnology.cn@HD" tvg-logo="https://i.imgur.com/QlF96eS.png" group-title="Documentary",[711ms] CCTV-Weapon & Technology (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Fgfjs.m3u8%3Fauth%3Dtestpub
-#EXTINF:-1 tvg-id="CCTVWorldGeography.cn@SD" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="Education",[713ms] CCTV-World Geography SD (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Fsjdl.m3u8%3Fauth%3Dtestpub
-#EXTINF:-1 tvg-id="CCTVStormFootball.cn@HD" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="Sports",[715ms] CCTV-Storm Football (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Ffyzq.m3u8%3Fauth%3Dtestpub
-#EXTINF:-1 tvg-id="CCTVStormTheater.cn@HD" tvg-logo="https://i.imgur.com/rEttkKm.png" group-title="Movies",[721ms] CCTV-Storm Theater (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Ffyjc.m3u8%3Fauth%3Dtestpub
-#EXTINF:-1 tvg-id="CCTVCultureofQuality.cn@SD" tvg-logo="https://i.imgur.com/Paig8gG.png" group-title="Undefined",[721ms] CCTV-Culture of Quality SD (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Fysjp.m3u8%3Fauth%3Dtestpub
-#EXTINF:-1 tvg-id="CCTVNostalgiaTheater.cn@HD" tvg-logo="https://i.imgur.com/TVs9PBc.png" group-title="Classic",[723ms] CCTV-Nostalgia Theater (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Fhjjc.m3u8%3Fauth%3Dtestpub
-#EXTINF:-1 tvg-id="CCTVTheFirstTheater.cn@HD" tvg-logo="https://i.imgur.com/eFxD3hq.png" group-title="Movies",[723ms] CCTV-The First Theater (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Fdyjc.m3u8%3Fauth%3Dtestpub
-#EXTINF:-1 tvg-id="CCTVGolfTennis.cn@HD" tvg-logo="https://i.imgur.com/iqJJTmH.png" group-title="Sports",[723ms] CCTV-Golf & Tennis (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Fgefwq.m3u8%3Fauth%3Dtestpub
-#EXTINF:-1 tvg-id="CCTVStormMusic.cn@HD" tvg-logo="https://i.imgur.com/IiiRmrf.png" group-title="Music",[723ms] CCTV-Storm Music (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Ffyyy.m3u8%3Fauth%3Dtestpub
-#EXTINF:-1 tvg-id="CCTVWomensFashion.cn@SD" tvg-logo="https://i.imgur.com/FVbP0aP.png" group-title="Lifestyle",[724ms] CCTV-Women's Fashion SD (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Fnxss.m3u8%3Fauth%3Dtestpub
-#EXTINF:-1 tvg-id="CCTVHealth.cn@HD" tvg-logo="https://i.imgur.com/AzpRtCz.png" group-title="Lifestyle",[726ms] CCTV-Health (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Fwsjk.m3u8%3Fauth%3Dtestpub
-#EXTINF:-1 tvg-id="CCTV8K.cn@HD" tvg-logo="https://i.imgur.com/fxVPMJF.png" group-title="Undefined",[778ms] CCTV-8K HD (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F192.151.150.154%2Flive%2Fcctv8k.m3u8
-#EXTINF:-1 tvg-id="HunanEntertainmentChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/hnyl.jpg" group-title="Entertainment",[781ms] Hunan Entertainment Channel
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F192.151.150.154%2Flive%2Fhnyl.m3u8
-#EXTINF:-1 tvg-id="BRTVKakuChildrensChannel.cn@SD" tvg-logo="https://i.imgur.com/t8X4wPZ.png" group-title="Kids",[787ms] BRTV Kaku Childrens Channel (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F221.120.140.115%3A8000%2Fplay%2Fa01f
-#EXTINF:-1 tvg-id="CCTVBilliards.cn@HD" tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="Sports",[865ms] CCTV-Billiards (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Fystq.m3u8%3Fauth%3Dtestpub
-#EXTINF:-1 tvg-id="ABNChina.us@SD" tvg-logo="https://i.imgur.com/zagVLQH.png" group-title="Religious",[1023ms] ABN China (720p)
+#EXTINF:-1 tvg-id="DragonTVInternational.cn@SD" tvg-logo="https://i.imgur.com/WqM6xnF.png" group-title="General",[414ms] Dragon TV International
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Frestream.pdtvhd.com%2Fmemfs%2F0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8
+#EXTINF:-1 tvg-id="ABNChina.us@SD" tvg-logo="https://i.imgur.com/zagVLQH.png" group-title="Religious",[717ms] ABN China (720p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fmediaserver.abnvideos.com%2Fstreams%2Fabnchina.m3u8
-#EXTINF:-1 tvg-id="AnhuiTV.cn@SD" tvg-logo="https://i.imgur.com/gDn101f.png" group-title="Undefined",[1541ms] Anhui TV (1080p)
-https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Frestream.pdtvhd.com%2Fmemfs%2Fc1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
-#EXTINF:-1 tvg-id="TVBRICSChinese.cn@SD" tvg-logo="https://i.imgur.com/896132Z.png" group-title="General",[1637ms] TV BRICS Chinese (1080p)
+#EXTINF:-1 tvg-id="CCTVCultureofQuality.cn@SD" tvg-logo="https://i.imgur.com/Paig8gG.png" group-title="Undefined",[740ms] CCTV-Culture of Quality SD (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Fysjp.m3u8%3Fauth%3Dtestpub
+#EXTINF:-1 tvg-id="CCTVHealth.cn@HD" tvg-logo="https://i.imgur.com/AzpRtCz.png" group-title="Lifestyle",[740ms] CCTV-Health (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Fwsjk.m3u8%3Fauth%3Dtestpub
+#EXTINF:-1 tvg-id="CCTVStormMusic.cn@HD" tvg-logo="https://i.imgur.com/IiiRmrf.png" group-title="Music",[740ms] CCTV-Storm Music (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Ffyyy.m3u8%3Fauth%3Dtestpub
+#EXTINF:-1 tvg-id="CCTVWorldGeography.cn@SD" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="Education",[745ms] CCTV-World Geography SD (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Fsjdl.m3u8%3Fauth%3Dtestpub
+#EXTINF:-1 tvg-id="CCTVGolfTennis.cn@HD" tvg-logo="https://i.imgur.com/iqJJTmH.png" group-title="Sports",[746ms] CCTV-Golf & Tennis (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Fgefwq.m3u8%3Fauth%3Dtestpub
+#EXTINF:-1 tvg-id="CCTVBilliards.cn@HD" tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="Sports",[747ms] CCTV-Billiards (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Fystq.m3u8%3Fauth%3Dtestpub
+#EXTINF:-1 tvg-id="CCTVNostalgiaTheater.cn@HD" tvg-logo="https://i.imgur.com/TVs9PBc.png" group-title="Classic",[749ms] CCTV-Nostalgia Theater (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Fhjjc.m3u8%3Fauth%3Dtestpub
+#EXTINF:-1 tvg-id="CCTVTheFirstTheater.cn@HD" tvg-logo="https://i.imgur.com/eFxD3hq.png" group-title="Movies",[749ms] CCTV-The First Theater (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Fdyjc.m3u8%3Fauth%3Dtestpub
+#EXTINF:-1 tvg-id="CCTVStormFootball.cn@HD" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="Sports",[750ms] CCTV-Storm Football (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Ffyzq.m3u8%3Fauth%3Dtestpub
+#EXTINF:-1 tvg-id="CCTVWomensFashion.cn@SD" tvg-logo="https://i.imgur.com/FVbP0aP.png" group-title="Lifestyle",[750ms] CCTV-Women's Fashion SD (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Fnxss.m3u8%3Fauth%3Dtestpub
+#EXTINF:-1 tvg-id="CCTVWeaponTechnology.cn@HD" tvg-logo="https://i.imgur.com/QlF96eS.png" group-title="Documentary",[760ms] CCTV-Weapon & Technology (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Fgfjs.m3u8%3Fauth%3Dtestpub
+#EXTINF:-1 tvg-id="CCTVStormTheater.cn@HD" tvg-logo="https://i.imgur.com/rEttkKm.png" group-title="Movies",[764ms] CCTV-Storm Theater (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F38.75.136.137%3A98%2Fgslb%2Fdsdqpub%2Ffyjc.m3u8%3Fauth%3Dtestpub
+#EXTINF:-1 tvg-id="CCTV8K.cn@HD" tvg-logo="https://i.imgur.com/fxVPMJF.png" group-title="Undefined",[812ms] CCTV-8K HD (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F192.151.150.154%2Flive%2Fcctv8k.m3u8
+#EXTINF:-1 tvg-id="BRTVKakuChildrensChannel.cn@SD" tvg-logo="https://i.imgur.com/t8X4wPZ.png" group-title="Kids",[838ms] BRTV Kaku Childrens Channel (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F221.120.140.115%3A8000%2Fplay%2Fa01f
+#EXTINF:-1 tvg-id="HunanEntertainmentChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/hnyl.jpg" group-title="Entertainment",[847ms] Hunan Entertainment Channel
+https://fc.jymm5820.dpdns.org/proxy?url=http%3A%2F%2F192.151.150.154%2Flive%2Fhnyl.m3u8
+#EXTINF:-1 tvg-id="TVBRICSChinese.cn@SD" tvg-logo="https://i.imgur.com/896132Z.png" group-title="General",[851ms] TV BRICS Chinese (1080p)
 https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fchibrics.mediacdn.ru%2Fcdn%2Fbrics%2Fchinese%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="AnhuiTV.cn@SD" tvg-logo="https://i.imgur.com/gDn101f.png" group-title="Undefined",[878ms] Anhui TV (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Frestream.pdtvhd.com%2Fmemfs%2Fc1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
+#EXTINF:-1 tvg-id="VoATVChina.cn@SD" tvg-logo="https://i.imgur.com/XCTZkoq.png" group-title="Undefined",[1023ms] VoA TV China (1080p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fvoa-ingest.akamaized.net%2Fhls%2Flive%2F2033878%2Ftvmc08%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="AngelTV.in@Chinese" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="Religious",[1312ms] Angel TV Chinese (720p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Fjanya-digimix.akamaized.net%2Fvglive-sk-999451%2Fchinese%2Fngrp%3Aangelchinese_all%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="HebeiTV.cn@SD" tvg-logo="https://i.imgur.com/Z5Ppzbi.png" group-title="General",[2445ms] Hebei TV (540p)
+https://fc.jymm5820.dpdns.org/proxy?url=https%3A%2F%2Frestream.pdtvhd.com%2Fmemfs%2F1db8c005-9365-4b32-94a4-3736987b5646.m3u8
